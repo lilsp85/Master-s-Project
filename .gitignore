@@ -8,13 +8,16 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.pyre/
 
 # Python virtual environments
 .venv/
 venv/
 env/
+ENV/
 /masters-project/
 /First Things/pdfprocessor/
+/First_Things/pdfprocessor/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -34,3 +37,15 @@ dist/
 .coverage
 .coverage.*
 htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+# Generated PDF extraction output (keep source PDFs tracked)
+/knowledge_base/processed/
+
+# Local editor files
+.idea/
+*.swp
+*.swo
+*~
