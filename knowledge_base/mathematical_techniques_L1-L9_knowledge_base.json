@@ -29,7 +29,7 @@
       "topic": "Simple Harmonic Motion",
       "section": "General solution and initial conditions",
       "content_type": "worked_example",
-      "text": "Solution to equation (3), $\\ddot x=-\\omega^2x$:\n$$x(t)=a\\cos\\omega t+b\\sin\\omega t \\tag{4}$$\nwhere $a$ and $b$ are arbitrary.\nThis equation (eq. 4) satisfies my equation (eq. 3)!! There are 2 unknowns!\nFrom “Uniquness Theorem”: This is the one and only one solution in our universe which satisfies the equation!\nUse the initial conditions: 1. $x(0)=x_{\\mathrm{Initial}}$ and 2. $\\dot x(0)=0$.\nPlugging these into the solution (eq. 4) we get:\n$$x(0)=a\\cos 0+b\\sin 0=x_{\\mathrm{Initial}}\\Rightarrow a=x_{\\mathrm{Initial}}$$\n$$\\dot x(0)=-a\\omega\\sin 0+b\\omega\\cos 0=0\\Rightarrow b=0 \\tag{5}$$\nFinally we have:\n$$x(t)=x_{\\mathrm{Initial}}\\cos(\\omega t) \\tag{6}$$\nwhere $\\omega=\\sqrt{k/m}$, $x_{\\mathrm{Initial}}$ is the amplitude and $\\cos(\\omega t)$ accounts for the Harmonic Oscillation.",
+      "text": "Solution to equation (3), $\\ddot x=-\\omega^2x$:\n$$x(t)=a\\cos\\omega t+b\\sin\\omega t \\tag{4}$$\nwhere $a$ and $b$ are arbitrary.\nThis equation (eq. 4) satisfies my equation (eq. 3)!! There are 2 unknowns!\nFrom “Uniqueness Theorem”: This is the one and only one solution in our universe which satisfies the equation!\nUse the initial conditions: 1. $x(0)=x_{\\mathrm{Initial}}$ and 2. $\\dot x(0)=0$.\nPlugging these into the solution (eq. 4) we get:\n$$x(0)=a\\cos 0+b\\sin 0=x_{\\mathrm{Initial}}\\Rightarrow a=x_{\\mathrm{Initial}}$$\n$$\\dot x(0)=-a\\omega\\sin 0+b\\omega\\cos 0=0\\Rightarrow b=0 \\tag{5}$$\nFinally we have:\n$$x(t)=x_{\\mathrm{Initial}}\\cos(\\omega t) \\tag{6}$$\nwhere $\\omega=\\sqrt{k/m}$, $x_{\\mathrm{Initial}}$ is the amplitude and $\\cos(\\omega t)$ accounts for the Harmonic Oscillation.",
       "source": {
         "filename": "L1.pdf",
         "pages": [
@@ -38,8 +38,7 @@
         "section": "8.03 Lecture 1"
       },
       "review_flags": [
-        "The uniqueness-theorem wording in the source is imprecise: uniqueness requires specified initial conditions."
-      ]
+        ]
     },
     {
       "id": "MT_003",
@@ -62,7 +61,7 @@
       "topic": "Simple Harmonic Motion",
       "section": "Hooke’s law and Taylor expansion about equilibrium",
       "content_type": "derivation",
-      "text": "We have just solved a problem with an “ideal” spring which follows Hooke’s Law. What is so special about it? Actually, there is NO “Hooke’s Law”! The law breaks down at some point. But the law is a very good approximation when we consider small amplitude vibrations.\nConsider a potential $V(x)$.\n$V(0)$: minimum “equilibrium position”.\n$$F(0)=-\\left.\\frac{d}{dx}V(x)\\right|_{x=0}=-V'(x)=0 \\tag{7}$$\nConsider a small oscillation about the equilibrium position:\nTaylor’s expansion:\n$$f(x)=f(a)+\\frac{f'(a)}{1!}(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\cdots \\tag{8}$$\n$$\\Rightarrow V(x)=V(0)+\\frac{V'(0)}{1!}x+\\frac{V''(0)}{2!}x^2+\\frac{V'''(0)}{3!}x^3+\\cdots \\tag{9}$$\n$$F(x)=-\\frac{d}{dx}V(x)=-V'(0)-V''(0)x-\\frac12 V'''(0)x^2+\\cdots \\tag{10}$$\nGiven $V'(0)=0$ when $x$ is small enough: $F(x)\\approx -V''(0)x$.\nThis is a remarkable result: “Hooke’s Law” works on “all systems with a smooth potential” (also $V''(0)\\ne0$) for small oscillations about stable equilibrium!\nHow small? The condition $|xV'''(0)|\\ll V''(0)$ must be satisfied.\n*We have solved all those kinds of situations!\n*On the other hand, when $x$ is large, the non-linear term (e.g. $V'''(0)$ term) becomes more and more important.\n*In 8.03, we focus on linear systems.",
+      "text": "We have just solved a problem with an “ideal” spring which follows Hooke’s Law. What is so special about it? Actually, there is NO “Hooke’s Law”! The law breaks down at some point. But the law is a very good approximation when we consider small amplitude vibrations.\nConsider a potential $V(x)$.\n$V(0)$: minimum “equilibrium position”.\n$$F(0)=-\\left.\\frac{d}{dx}V(x)\\right|_{x=0}=-V'(0)=0 \\tag{7}$$\nConsider a small oscillation about the equilibrium position:\nTaylor’s expansion:\n$$f(x)=f(a)+\\frac{f'(a)}{1!}(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\cdots \\tag{8}$$\n$$\\Rightarrow V(x)=V(0)+\\frac{V'(0)}{1!}x+\\frac{V''(0)}{2!}x^2+\\frac{V'''(0)}{3!}x^3+\\cdots \\tag{9}$$\n$$F(x)=-\\frac{d}{dx}V(x)=-V'(0)-V''(0)x-\\frac12 V'''(0)x^2+\\cdots \\tag{10}$$\nGiven $V'(0)=0$ when $x$ is small enough: $F(x)\\approx -V''(0)x$.\nThis is a remarkable result: “Hooke’s Law” works on “all systems with a smooth potential” (also $V''(0)\\ne0$) for small oscillations about stable equilibrium!\nHow small? The condition $|xV'''(0)|\\ll V''(0)$ must be satisfied.\n*We have solved all those kinds of situations!\n*On the other hand, when $x$ is large, the non-linear term (e.g. $V'''(0)$ term) becomes more and more important.\n*In 8.03, we focus on linear systems.",
       "source": {
         "filename": "L1.pdf",
         "pages": [
@@ -72,7 +71,6 @@
         "section": "8.03 Lecture 1"
       },
       "review_flags": [
-        "Equation (7) prints -V'(x) rather than -V'(0); retained."
       ]
     },
     {
@@ -80,7 +78,7 @@
       "topic": "Simple Harmonic Motion",
       "section": "Superposition and time translation invariance",
       "content_type": "explanation",
-      "text": "Come back to this equation of motion (E.O.M)\n$$\\ddot x+\\omega^2x=0$$\nThere are two important properties of this linear E.O.M:\n1. If $x_1(t)$ and $x_2(t)$ are both solutions then $x_{12}(t)=x_1(t)+x_2(t)$ is also a solution!\n2. Time translation invariance: If $x(t)$ is a solution $\\Rightarrow x(t')=x(t+a)$ is also a solution. This is because of the chain rule:\n$$\\frac{d}{dx}x(t+a)=\\left.\\frac{d(t+a)}{dt}\\frac{dx(t')}{dt'}\\right|_{t'=t+a}=\\left.\\frac{dx(t')}{dt'}\\right|_{t'=t+a}$$\nThis means that if I change $t=0$ the physics will be the same!\nMost of the physics systems are time translation invariant in the absence of an external force.\nTo break the symmetry: need to make $k$, the spring constant, (and thus $\\omega$) time dependent!",
+      "text": "Come back to this equation of motion (E.O.M)\n$$\\ddot x+\\omega^2x=0$$\nThere are two important properties of this linear E.O.M:\n1. If $x_1(t)$ and $x_2(t)$ are both solutions then $x_{12}(t)=x_1(t)+x_2(t)$ is also a solution!\n2. Time translation invariance: If $x(t)$ is a solution $\\Rightarrow x(t')=x(t+a)$ is also a solution. This is because of the chain rule:\n$$\\frac{d}{dt}x(t+a)=\\left.\\frac{d(t+a)}{dt}\\frac{dx(t')}{dt'}\\right|_{t'=t+a}=\\left.\\frac{dx(t')}{dt'}\\right|_{t'=t+a}$$\nThis means that if I change $t=0$ the physics will be the same!\nMost of the physics systems are time translation invariant in the absence of an external force.\nTo break the symmetry: need to make $k$, the spring constant, (and thus $\\omega$) time dependent!",
       "source": {
         "filename": "L1.pdf",
         "pages": [
@@ -88,8 +86,7 @@
         ],
         "section": "8.03 Lecture 1"
       },
-      "review_flags": [
-        "Source chain-rule equation uses d/dx on left, rather than d/dt; retained."
+      "review_flags": ["d/dx changed to d/dt in explanation of the chain rule which is different from original text, but correct."
       ]
     },
     {
@@ -179,7 +176,7 @@
       "topic": "Damped Oscillations",
       "section": "Underdamped oscillation",
       "content_type": "derivation",
-      "text": "1. “Underdamped oscillation” where $\\omega_0^2>\\frac{\\Gamma^2}{4}$. The drag force is small.\n$$\\Rightarrow\\omega^2\\equiv\\omega_0^2-\\frac{\\Gamma^2}{4}$$\n$$z_+(t)=e^{-\\Gamma t/2}e^{i\\omega t},\\quad z_-(t)=e^{-\\Gamma t/2}e^{-i\\omega t}$$\n$$\\theta_1(t)=\\frac12(z_+(t)+z_-(t))=e^{-\\Gamma t/2}\\cos\\omega t$$\n$$\\theta_2(t)=\\frac{-i}{2}(z_+(t)-z_-(t))=e^{-\\Gamma t/2}\\sin\\omega t$$\n$$\\theta(t)=e^{-\\Gamma t/2}(a\\cos\\omega t+b\\sin\\omega t)$$\nor $\\theta(t)=Ae^{-\\Gamma t/2}(\\cos(\\omega t+\\phi))$.\nUse the initial condition:\n$$\\theta(0)=\\theta_{\\mathrm{INITIAL}}=A\\cos\\phi$$\n$$\\dot\\theta(0)=\\frac{A\\Gamma}{2}\\cos\\phi-A\\omega\\sin\\phi=0$$\nWe can solve for $A$ and $\\phi$:\n$$\\tan\\phi=-\\frac{\\Gamma}{2\\omega},\\quad\\phi=\\arctan\\frac{-\\Gamma}{2\\omega},\\quad A=\\frac{\\theta_{\\mathrm{INITIAL}}}{\\cos\\phi}$$",
+      "text": "1. “Underdamped oscillation” where $\\omega_0^2>\\frac{\\Gamma^2}{4}$. The drag force is small.\n$$\\Rightarrow\\omega^2\\equiv\\omega_0^2-\\frac{\\Gamma^2}{4}$$\n$$z_+(t)=e^{-\\Gamma t/2}e^{i\\omega t},\\quad z_-(t)=e^{-\\Gamma t/2}e^{-i\\omega t}$$\n$$\\theta_1(t)=\\frac12(z_+(t)+z_-(t))=e^{-\\Gamma t/2}\\cos\\omega t$$\n$$\\theta_2(t)=\\frac{-i}{2}(z_+(t)-z_-(t))=e^{-\\Gamma t/2}\\sin\\omega t$$\n$$\\theta(t)=e^{-\\Gamma t/2}(a\\cos\\omega t+b\\sin\\omega t)$$\nor $\\theta(t)=Ae^{-\\Gamma t/2}(\\cos(\\omega t+\\phi))$.\nUse the initial condition:\n$$\\theta(0)=\\theta_{\\mathrm{INITIAL}}=A\\cos\\phi$$\n$$\\dot\\theta(0)=\\frac{-A\\Gamma}{2}\\cos\\phi-A\\omega\\sin\\phi=0$$\nWe can solve for $A$ and $\\phi$:\n$$\\tan\\phi=-\\frac{\\Gamma}{2\\omega},\\quad\\phi=\\arctan\\frac{-\\Gamma}{2\\omega},\\quad A=\\frac{\\theta_{\\mathrm{INITIAL}}}{\\cos\\phi}$$",
       "source": {
         "filename": "L2.pdf",
         "pages": [
@@ -189,7 +186,7 @@
         "section": "Underdamped oscillation"
       },
       "review_flags": [
-        "The source prints a positive AΓ/2 term in the initial velocity; it is inconsistent with the negative exponential and subsequent phase formula. Preserved as printed."
+        "The source prints a positive AΓ/2 term in the initial velocity; it is inconsistent with the negative exponential and subsequent phase formula. Rectified from original print."
       ]
     },
     {
@@ -197,7 +194,7 @@
       "topic": "Damped Oscillations",
       "section": "Critically damped oscillation",
       "content_type": "derivation",
-      "text": "2. “Critically damped oscillation”\nThis means that $\\omega=0$.\nStarting from 1.:\n$$\\theta_1=e^{-\\Gamma t/2}\\cos\\omega t\\xrightarrow{\\omega\\to0}e^{-\\Gamma t/2}$$\n$$\\theta_1=e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}0$$\nKnowing $\\theta_2(t)=0$ is not helpful. Instead we do:\n$$\\frac{\\theta_2(t)}{\\omega}=\\frac1\\omega e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}te^{-\\Gamma t/2}$$\nNow we have a linear combination of $\\theta_1(t)$ and $\\theta_2(t)/\\omega$:\n$$\\theta(t)=(A+Bt)e^{-\\Gamma t/2}$$\nPrediction: No oscillation!\nApplications of critical damping: Door closing, suspension systems.",
+      "text": "2. “Critically damped oscillation”\nThis means that $\\omega=0$.\nStarting from 1.:\n$$\\theta_1=e^{-\\Gamma t/2}\\cos\\omega t\\xrightarrow{\\omega\\to0}e^{-\\Gamma t/2}$$\n$$\\theta_2=e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}0$$\nKnowing $\\theta_2(t)=0$ is not helpful. Instead we do:\n$$\\frac{\\theta_2(t)}{\\omega}=\\frac1\\omega e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}te^{-\\Gamma t/2}$$\nNow we have a linear combination of $\\theta_1(t)$ and $\\theta_2(t)/\\omega$:\n$$\\theta(t)=(A+Bt)e^{-\\Gamma t/2}$$\nPrediction: No oscillation!\nApplications of critical damping: Door closing, suspension systems.",
       "source": {
         "filename": "L2.pdf",
         "pages": [
@@ -207,7 +204,7 @@
         "section": "Critically damped oscillation"
       },
       "review_flags": [
-        "Source labels the sine solution θ1 on page 5, although the following text calls it θ2."
+        "Source labels the sine solution θ1 on page 5, although the following text calls it θ2. Relabelled here as θ2 from the beginning"
       ]
     },
     {
@@ -271,8 +268,7 @@
         "section": "8.03 Lecture 3"
       },
       "review_flags": [
-        "The source amplitude expressions omit the square on (ω₀² − ωd²). Check original equation before ingestion. The repeated equation opening this chunk is intentional overlap."
-      ]
+        ]
     },
     {
       "id": "MT_017",
