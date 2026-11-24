@@ -1,0 +1,889 @@
+{
+  "document_title": "Mathematical Techniques",
+  "source_attribution": {
+    "provider": "MIT OpenCourseWare",
+    "course": "8.03SC Physics III: Vibrations and Waves",
+    "term": "Fall 2016",
+    "website": "https://ocw.mit.edu",
+    "terms": "https://ocw.mit.edu/terms"
+  },
+  "chunks": [
+    {
+      "id": "MT_001",
+      "topic": "Simple Harmonic Motion",
+      "section": "Spring-mass system and equation of motion",
+      "content_type": "derivation",
+      "text": "We are trying to understand the motion of a mass attached to an idealized spring!\nSpring Constant = $k$\nSpring natural length = $l_0$\nDefine coordinate system, $x$.\n$x=0$: “Equilibrium Position”.\n$m$: moves only in the $x$ direction.\nGoal: predict what will happen at time = $t$.\nHow many forces are acting on the block?\nTotal force: $\\vec F=\\vec F_S+\\vec F_N+\\vec F_g$.\nWe know that the mass only moves in the $x$ direction.\n$$\\vec F_N=-\\vec F_g=mg\\hat y$$\n$$\\Rightarrow \\vec F=\\vec F_S=-kx(t)\\hat x \\tag{1}$$\nFrom Newton’s Law:\n$$\\vec F=m\\vec a=m\\frac{d^2x(t)}{dt^2}\\hat x=m\\ddot x(t)\\hat x=-kx(t)\\hat x \\tag{2}$$\nSince everything is in the $x$ direction we drop $\\hat x$.\n$$\\ddot x=-\\frac{k}{m}x=-\\omega^2x \\tag{3}$$\nwhere we define $\\omega\\equiv\\sqrt{\\frac{k}{m}}$ to make life easier :)\nNow we have successfully translated a physical situation into a mathematical description: I have the equation of motion; I have the initial conditions.",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_002",
+      "topic": "Simple Harmonic Motion",
+      "section": "General solution and initial conditions",
+      "content_type": "worked_example",
+      "text": "Solution to equation (3), $\\ddot x=-\\omega^2x$:\n$$x(t)=a\\cos\\omega t+b\\sin\\omega t \\tag{4}$$\nwhere $a$ and $b$ are arbitrary.\nThis equation (eq. 4) satisfies my equation (eq. 3)!! There are 2 unknowns!\nFrom “Uniquness Theorem”: This is the one and only one solution in our universe which satisfies the equation!\nUse the initial conditions: 1. $x(0)=x_{\\mathrm{Initial}}$ and 2. $\\dot x(0)=0$.\nPlugging these into the solution (eq. 4) we get:\n$$x(0)=a\\cos 0+b\\sin 0=x_{\\mathrm{Initial}}\\Rightarrow a=x_{\\mathrm{Initial}}$$\n$$\\dot x(0)=-a\\omega\\sin 0+b\\omega\\cos 0=0\\Rightarrow b=0 \\tag{5}$$\nFinally we have:\n$$x(t)=x_{\\mathrm{Initial}}\\cos(\\omega t) \\tag{6}$$\nwhere $\\omega=\\sqrt{k/m}$, $x_{\\mathrm{Initial}}$ is the amplitude and $\\cos(\\omega t)$ accounts for the Harmonic Oscillation.",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": [
+        "The uniqueness-theorem wording in the source is imprecise: uniqueness requires specified initial conditions."
+      ]
+    },
+    {
+      "id": "MT_003",
+      "topic": "Simple Harmonic Motion",
+      "section": "Mathematical modelling",
+      "content_type": "explanation",
+      "text": "Let’s stop for a second and consider what we have done:\n1. Take a physical situation and translate it to a mathematical description.\n2. Solve the equation.\n3. The solution actually matches what the nature does to the mass.\nThis is amazing!\n*Note: Nobody understands why the nature can be described by mathematics . . .\nThis means that we use “the same tool” for the prediction of Higgs Boson, Quark Gluon Plasma, Gravitational Waves, and the motion of the mass in this example (!?)\n*Quote from Einstein:\n“The most incomprehensible thing about the universe is that it is comprehensible.”\n*Quote from Rene Descartes:\n“But in my opinion, everything in nature occurs mathematically.”",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_004",
+      "topic": "Simple Harmonic Motion",
+      "section": "Hooke’s law and Taylor expansion about equilibrium",
+      "content_type": "derivation",
+      "text": "We have just solved a problem with an “ideal” spring which follows Hooke’s Law. What is so special about it? Actually, there is NO “Hooke’s Law”! The law breaks down at some point. But the law is a very good approximation when we consider small amplitude vibrations.\nConsider a potential $V(x)$.\n$V(0)$: minimum “equilibrium position”.\n$$F(0)=-\\left.\\frac{d}{dx}V(x)\\right|_{x=0}=-V'(x)=0 \\tag{7}$$\nConsider a small oscillation about the equilibrium position:\nTaylor’s expansion:\n$$f(x)=f(a)+\\frac{f'(a)}{1!}(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\cdots \\tag{8}$$\n$$\\Rightarrow V(x)=V(0)+\\frac{V'(0)}{1!}x+\\frac{V''(0)}{2!}x^2+\\frac{V'''(0)}{3!}x^3+\\cdots \\tag{9}$$\n$$F(x)=-\\frac{d}{dx}V(x)=-V'(0)-V''(0)x-\\frac12 V'''(0)x^2+\\cdots \\tag{10}$$\nGiven $V'(0)=0$ when $x$ is small enough: $F(x)\\approx -V''(0)x$.\nThis is a remarkable result: “Hooke’s Law” works on “all systems with a smooth potential” (also $V''(0)\\ne0$) for small oscillations about stable equilibrium!\nHow small? The condition $|xV'''(0)|\\ll V''(0)$ must be satisfied.\n*We have solved all those kinds of situations!\n*On the other hand, when $x$ is large, the non-linear term (e.g. $V'''(0)$ term) becomes more and more important.\n*In 8.03, we focus on linear systems.",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": [
+        "Equation (7) prints -V'(x) rather than -V'(0); retained."
+      ]
+    },
+    {
+      "id": "MT_005",
+      "topic": "Simple Harmonic Motion",
+      "section": "Superposition and time translation invariance",
+      "content_type": "explanation",
+      "text": "Come back to this equation of motion (E.O.M)\n$$\\ddot x+\\omega^2x=0$$\nThere are two important properties of this linear E.O.M:\n1. If $x_1(t)$ and $x_2(t)$ are both solutions then $x_{12}(t)=x_1(t)+x_2(t)$ is also a solution!\n2. Time translation invariance: If $x(t)$ is a solution $\\Rightarrow x(t')=x(t+a)$ is also a solution. This is because of the chain rule:\n$$\\frac{d}{dx}x(t+a)=\\left.\\frac{d(t+a)}{dt}\\frac{dx(t')}{dt'}\\right|_{t'=t+a}=\\left.\\frac{dx(t')}{dt'}\\right|_{t'=t+a}$$\nThis means that if I change $t=0$ the physics will be the same!\nMost of the physics systems are time translation invariant in the absence of an external force.\nTo break the symmetry: need to make $k$, the spring constant, (and thus $\\omega$) time dependent!",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          4
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": [
+        "Source chain-rule equation uses d/dx on left, rather than d/dt; retained."
+      ]
+    },
+    {
+      "id": "MT_006",
+      "topic": "Simple Harmonic Motion",
+      "section": "Equivalent solution forms and Euler’s formula",
+      "content_type": "explanation",
+      "text": "Solution to $\\ddot x+\\omega^2x=0$:\n(1) $x(t)=a\\cos\\omega t+b\\sin\\omega t$ where $a$ and $b$ are arbitrary constants.\nWe can write this solution in different forms!\n(2) $x(t)=A\\cos(\\omega t+\\phi)=(A\\cos\\phi)\\cos\\omega t-(A\\sin\\phi)\\sin\\omega t$ where $A$ and $\\phi$ are arbitrary constants.\n(3) $x(t)=\\operatorname{Re}[Ae^{i(\\omega t+\\phi)}]$.\n(1) through (3) are the same solution, but written in different forms. (3) is a mathematical trick.\nIn principle:\n$$x(t)=\\operatorname{Re}[A\\cos(\\omega t+\\phi)+if(t)]$$\n$f(t)$ is an arbitrary real function. But if $f(t)=A\\sin(\\omega t+\\phi)$ amazing thing happens!\n$$x(t)=\\operatorname{Re}[A\\cos(\\omega t+\\phi)+iA\\sin(\\omega t+\\phi)]=\\operatorname{Re}[Ae^{i(\\omega t+\\phi)}] \\tag{11}$$\nNote: $e^{i\\theta}=\\cos\\theta+i\\sin\\theta$.\nWhat does this mean? “Phoenix function”\n1. Cannot be killed by differentiation!!\n2. It has a very nice property:\n$$e^{i\\theta_1}\\cdot e^{i\\theta_2}=e^{i(\\theta_1+\\theta_2)} \\tag{12}$$\n$$Ae^{i(\\omega t+\\phi)}\\xrightarrow{t\\to t+a}Ae^{i(\\omega(t+a)+\\phi)} \\tag{13}$$\nTime translation is just a rotation in the complex plane!",
+      "source": {
+        "filename": "L1.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "8.03 Lecture 1"
+      },
+      "review_flags": [
+        "The final statement about rotation is retained as an independent mathematical interpretation, not as a description of the excluded figure."
+      ]
+    },
+    {
+      "id": "MT_007",
+      "topic": "Simple Harmonic Motion",
+      "section": "LC circuit and generalised equation of motion",
+      "content_type": "worked_example",
+      "text": "Example: LC Circuit\n“Coordinate system”: Define clockwise current to be positive.\n$$I(t)=\\frac{dQ(t)}{dt}$$\nAt $t=0$, $I(0)=I_{\\mathrm{Initial}}$ and $Q(0)=0$.\n*Voltage drop: $L\\frac{dI}{dt}$\nCapacitor: $V=\\frac{Q}{C}$\n$$L\\frac{dI}{dt}+\\frac{Q}{C}=0\\Rightarrow\\ddot Q+\\frac{Q}{LC}=0$$\n$$Q(t)=A\\cos(\\omega_0t+\\phi)$$\n$$Q(t)=\\frac{I_{\\mathrm{Initial}}}{\\omega_0}\\sin\\omega_0t$$\nWe use the initial conditions $I(0)$ and $Q(0)$ to get $\\phi=-\\frac\\pi2$ and $A=\\frac{I_{\\mathrm{Initial}}}{\\omega_0}$ and we define $\\omega_0=\\sqrt{\\frac1{LC}}$.\nTo compare with our mass and spring system:\n$m\\leftrightarrow L$, $k\\leftrightarrow1/C$, $x\\leftrightarrow Q$.\nIn general, our equation of motion will look like:\n$$\\mu\\frac{d^2x}{dt^2}=-kx$$\nWhere $\\mu$ is a generalized mass, $x$ is a generalized coordinate and $k$ is a generalized spring constant.",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Example: LC Circuit"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_008",
+      "topic": "Simple Harmonic Motion",
+      "section": "Conservation of energy",
+      "content_type": "derivation",
+      "text": "In this system:\n“Kinetic energy” $=\\frac12\\mu\\left(\\frac{dx}{dt}\\right)^2$.\n“Potential energy” $=\\frac12kx^2$.\n“Total energy” $\\Rightarrow E=\\frac12\\mu\\left(\\frac{dx}{dt}\\right)^2+\\frac12kx^2$.\nIf we solve the equation: $\\ddot x+\\omega_0^2x=0$ where $\\omega_0=\\sqrt{\\frac{k}{\\mu}}$,\n$$x(t)=A\\cos(\\omega_0t+\\phi)$$\n$$\\frac{dx(t)}{dt}=-A\\omega_0\\sin(\\omega_0t+\\phi) \\tag{1}$$\nPlugging this into the total energy we get:\n$$E=\\frac12\\mu A^2\\omega_0^2\\sin^2(\\omega_0t+\\phi)+\\frac12 kA^2\\cos^2(\\omega_0t+\\phi)$$\n$$=\\frac12kA^2(\\sin^2(\\omega_0t+\\phi)+\\cos^2(\\omega_0t+\\phi))=\\frac12kA^2\\quad\\text{Constant!!!} \\tag{2}$$\nWe see our total energy is proportional to $A^2$, the square of the amplitude of oscillation and $k$, the generalized spring constant. The total energy remains constant but sometimes it is kinetic and sometimes it is stored in the potential.",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 2"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_009",
+      "topic": "Simple Harmonic Motion",
+      "section": "Rotational oscillator and small-angle approximation",
+      "content_type": "derivation",
+      "text": "Newton’s Law: $\\vec\\tau=I\\vec\\alpha$.\nOrigin: $\\theta=0\\Rightarrow$ Pointing downward. Define anti-clockwise rotation to be positive.\nInitial Condition: At $t=0\\Rightarrow\\theta(0)=\\theta_{\\mathrm{Initial}}$, $\\dot\\theta(0)=0$.\n$$\\vec\\tau=\\vec R\\times\\vec F$$\n$$\\tau=-mg\\frac l2\\sin\\theta(t)$$\nSince this system is rotating in a single plane we can drop the vector sign over $\\tau$.\nFrom Newton’s Law:\n$$\\tau=I\\alpha(t)=I\\ddot\\theta(t)=-\\frac{mgl}{2}\\sin\\theta(t)$$\n$$\\ddot\\theta(t)=\\frac{-mgl}{2I}\\sin\\theta(t),\\qquad I=\\frac13ml^2$$\n$$\\ddot\\theta(t)=-\\frac{3g}{2l}\\sin\\theta(t)=-\\omega_0^2\\sin\\theta(t)$$\nWhere $\\omega_0=\\sqrt{3g/(2l)}$.\nNow again: we have mathematically described the physical situation. This equation of motion contains everything we need to know. We need to solve this equation.\nHowever, life is hard! We don’t know how to solve $\\ddot\\theta=-\\omega_0^2\\sin\\theta$.\nNot the end of the world. We can either solve it by a computer or we can consider a special case: small angle limit.\n$$\\theta(t)\\to0\\Rightarrow\\sin\\theta(t)\\approx\\theta$$\n$\\theta(t)=1^\\circ\\Rightarrow\\sin\\theta/\\theta=99.99\\%$; $5^\\circ\\Rightarrow99.9\\%$; $10^\\circ\\Rightarrow99.5\\%$.\nThe approximation is quite good!\nThe equation of motion becomes: $\\ddot\\theta(t)=-\\omega_0^2\\theta(t)$.\nWe have solved this equation of motion in previous lectures! Recall the solution:\n$$\\theta(t)=A\\cos(\\omega_0t+\\phi)$$\nImplementing the initial conditions we conclude:\n$$0=-\\omega_0A\\sin\\phi\\Rightarrow\\phi=0$$\n$$\\theta_{\\mathrm{Initial}}=A\\Rightarrow\\theta(t)=\\theta_{\\mathrm{Initial}}\\cos(\\omega_0t)$$",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 2"
+      },
+      "review_flags": [
+        "The geometry of the rotating rod is not fully specified in prose; the retained torque and moment of inertia supply the mathematical setup without reproducing the diagram."
+      ]
+    },
+    {
+      "id": "MT_010",
+      "topic": "Damped Oscillations",
+      "section": "Linear damping and characteristic equation",
+      "content_type": "derivation",
+      "text": "Now we will add a drag force:\n$$\\tau_{\\mathrm{DRAG}}(t)=-b\\dot\\theta(t)$$\nWe chose this form, not only because it is the most realistic but because it is solvable, but also it is not totally unrealistic. If we choose more complicated forms of the drag force, we would have to solve it by a computer.\n*EQUATION OF MOTION:\n$$\\ddot\\theta(t)=\\frac{\\tau(t)}I=\\frac{\\tau_g(t)+\\tau_{\\mathrm{DRAG}}(t)}I=\\frac{-mg\\frac l2\\sin\\theta(t)-b\\dot\\theta(t)}{\\frac13ml^2}$$\nImplementing the small angle approximation, $\\sin\\theta(t)\\approx\\theta(t)$:\n$$\\approx-\\frac{3g}{2l}\\theta(t)-\\frac{3b}{ml^2}\\dot\\theta(t)$$\nDefine $\\omega_0^2=\\frac{3g}{2l}$, $\\Gamma=\\frac{3b}{ml^2}$.\nAgain: The reason we define $\\omega_0$ and $\\Gamma$ is to simplify things and make our lives easier. We can write our equation of motion:\n$$\\ddot\\theta(t)+\\Gamma\\dot\\theta(t)+\\omega_0^2\\theta(t)=0$$\nNow we want to solve this equation. Use complex notation!\n$$\\theta(t)=\\operatorname{Re}[z(t)],\\qquad z(t)=e^{i\\alpha t}$$\n$$\\ddot z(t)+\\Gamma\\dot z(t)+\\omega_0^2z(t)=0$$\n$$(-\\alpha^2+i\\Gamma\\alpha+\\omega_0^2)e^{i\\alpha t}=0$$\n$e^{i\\alpha t}$ is never zero.\n$$\\Rightarrow\\alpha^2-i\\Gamma\\alpha-\\omega_0^2=0$$\n$$\\Rightarrow\\alpha=\\frac{i\\Gamma}{2}\\pm\\sqrt{\\omega_0^2-\\frac{\\Gamma^2}{4}}$$\nNow there are three possibilities for the last term.",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 2"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_011",
+      "topic": "Damped Oscillations",
+      "section": "Underdamped oscillation",
+      "content_type": "derivation",
+      "text": "1. “Underdamped oscillation” where $\\omega_0^2>\\frac{\\Gamma^2}{4}$. The drag force is small.\n$$\\Rightarrow\\omega^2\\equiv\\omega_0^2-\\frac{\\Gamma^2}{4}$$\n$$z_+(t)=e^{-\\Gamma t/2}e^{i\\omega t},\\quad z_-(t)=e^{-\\Gamma t/2}e^{-i\\omega t}$$\n$$\\theta_1(t)=\\frac12(z_+(t)+z_-(t))=e^{-\\Gamma t/2}\\cos\\omega t$$\n$$\\theta_2(t)=\\frac{-i}{2}(z_+(t)-z_-(t))=e^{-\\Gamma t/2}\\sin\\omega t$$\n$$\\theta(t)=e^{-\\Gamma t/2}(a\\cos\\omega t+b\\sin\\omega t)$$\nor $\\theta(t)=Ae^{-\\Gamma t/2}(\\cos(\\omega t+\\phi))$.\nUse the initial condition:\n$$\\theta(0)=\\theta_{\\mathrm{INITIAL}}=A\\cos\\phi$$\n$$\\dot\\theta(0)=\\frac{A\\Gamma}{2}\\cos\\phi-A\\omega\\sin\\phi=0$$\nWe can solve for $A$ and $\\phi$:\n$$\\tan\\phi=-\\frac{\\Gamma}{2\\omega},\\quad\\phi=\\arctan\\frac{-\\Gamma}{2\\omega},\\quad A=\\frac{\\theta_{\\mathrm{INITIAL}}}{\\cos\\phi}$$",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Underdamped oscillation"
+      },
+      "review_flags": [
+        "The source prints a positive AΓ/2 term in the initial velocity; it is inconsistent with the negative exponential and subsequent phase formula. Preserved as printed."
+      ]
+    },
+    {
+      "id": "MT_012",
+      "topic": "Damped Oscillations",
+      "section": "Critically damped oscillation",
+      "content_type": "derivation",
+      "text": "2. “Critically damped oscillation”\nThis means that $\\omega=0$.\nStarting from 1.:\n$$\\theta_1=e^{-\\Gamma t/2}\\cos\\omega t\\xrightarrow{\\omega\\to0}e^{-\\Gamma t/2}$$\n$$\\theta_1=e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}0$$\nKnowing $\\theta_2(t)=0$ is not helpful. Instead we do:\n$$\\frac{\\theta_2(t)}{\\omega}=\\frac1\\omega e^{-\\Gamma t/2}\\sin\\omega t\\xrightarrow{\\omega\\to0}te^{-\\Gamma t/2}$$\nNow we have a linear combination of $\\theta_1(t)$ and $\\theta_2(t)/\\omega$:\n$$\\theta(t)=(A+Bt)e^{-\\Gamma t/2}$$\nPrediction: No oscillation!\nApplications of critical damping: Door closing, suspension systems.",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Critically damped oscillation"
+      },
+      "review_flags": [
+        "Source labels the sine solution θ1 on page 5, although the following text calls it θ2."
+      ]
+    },
+    {
+      "id": "MT_013",
+      "topic": "Damped Oscillations",
+      "section": "Overdamped oscillation",
+      "content_type": "derivation",
+      "text": "3. “Overdamped oscillation” which means $\\omega_0^2<\\frac{\\Gamma^2}{4}$, there is a huge drag force!\n$$\\alpha=\\frac{i\\Gamma}{2}\\pm\\sqrt{\\omega_0^2-\\frac{\\Gamma^2}{4}}=i\\left(\\frac{\\Gamma}{2}\\pm\\sqrt{\\frac{\\Gamma^2}{4}-\\omega_0^2}\\right)$$\nDefine $\\Gamma_{\\pm}=\\frac{\\Gamma}{2}\\pm\\sqrt{\\frac{\\Gamma^2}{4}-\\omega_0^2}$.\n$$\\Rightarrow\\text{Solution: }\\theta(t)=A_+e^{-\\Gamma_+t}+A_-e^{-\\Gamma_-t}$$\nNo oscillation! Two exponentially decaying terms.",
+      "source": {
+        "filename": "L2.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Overdamped oscillation"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_014",
+      "topic": "Damped Oscillations",
+      "section": "Summary of damping regimes",
+      "content_type": "formula",
+      "text": "Summary: solution of $\\ddot\\theta+\\Gamma\\dot\\theta+\\omega_0^2\\theta=0$.\n(0): $\\Gamma=0$ No damping:\n$$\\theta(t)=A\\cos(\\omega_0t+\\alpha)$$\n(1): $\\omega_0^2>\\Gamma^2/4$ Underdamped Oscillator:\n$$\\theta(t)=Ae^{-\\Gamma t/2}\\cos(\\omega t+\\alpha),\\quad\\omega=\\sqrt{\\omega_0^2-\\Gamma^2/4}$$\n(2): $\\omega_0^2=\\Gamma^2/4$ Critically damped oscillator:\n$$\\theta(t)=(A+Bt)e^{-\\Gamma t/2}$$\n(3): $\\omega_0^2<\\Gamma^2/4$ Overdamped Oscillator:\n$$\\theta(t)=Ae^{-(\\Gamma/2+\\beta)t}+Be^{-(\\Gamma/2-\\beta)t},\\quad\\beta=\\sqrt{\\Gamma^2/4-\\omega_0^2}$$",
+      "source": {
+        "filename": "L3.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Summary: solution of damped oscillator equation"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_015",
+      "topic": "Driven Oscillations",
+      "section": "Driven oscillator equation and complex ansatz",
+      "content_type": "derivation",
+      "text": "Continue from lecture 2: Now we are interested in giving a driving force to this rod. Assume that the force produces a torque:\n$$\\tau_{\\mathrm{DRIVE}}=d_0\\cos\\omega_dt$$\nTotal torque: $\\tau(t)=\\tau_g(t)+\\tau_{\\mathrm{DRAG}}(t)+\\tau_{\\mathrm{DRIVE}}(t)$.\nEquation of motion:\n$$\\ddot\\theta+\\Gamma\\dot\\theta+\\omega_0^2\\theta=\\frac{d_0}{I}\\cos\\omega_dt$$\nWhere, from last lecture, we have defined:\n$$\\Gamma\\equiv\\frac{3b}{ml^2},\\qquad\\omega_0\\equiv\\sqrt{\\frac{3g}{2l}}$$\nWhere $\\Gamma$ is the size of the drag force and $\\omega_0$ is the natural angular frequency (i.e., without drive).\nAlso, define $f_0\\equiv d_0/I$. Now our equation of motion reads:\n$$\\ddot\\theta+\\Gamma\\dot\\theta+\\omega_0^2\\theta=f_0\\cos\\omega_dt$$\nWe would like to construct something to “cancel” $\\cos\\omega_dt$. Idea: use complex notation:\n$$\\ddot z+\\Gamma\\dot z+\\omega_0^2z=f_0e^{i\\omega_dt}$$\nGuess: $z(t)=Ae^{i(\\omega_dt-\\delta)}$, where the $\\delta$ is designed to cancel $e^{i\\omega_dt}$. It takes some time for the system to “feel” the driving torque. Taking our derivatives gives us:\n$$\\dot z(t)=i\\omega_dz,\\quad\\ddot z(t)=-\\omega_d^2z$$\nInsert these results into the equation of motion:\n$$(-\\omega_d^2+i\\omega_d\\Gamma+\\omega_0^2)z(t)=f_0e^{i\\omega_dt}$$\n$$(-\\omega_d^2+i\\omega_d\\Gamma+\\omega_0^2)Ae^{i(\\omega_dt-\\delta)}=f_0e^{i\\omega_dt}$$\n$$(-\\omega_d^2+i\\omega_d\\Gamma+\\omega_0^2)A=f_0e^{i\\delta}=f_0(\\cos\\delta+i\\sin\\delta)$$",
+      "source": {
+        "filename": "L3.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 3"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_016",
+      "topic": "Driven Oscillations",
+      "section": "Amplitude, phase, steady state and transient",
+      "content_type": "derivation",
+      "text": "Since this is a complex equation, we can solve for $A$ and $\\delta$:\n$$(-\\omega_d^2+i\\omega_d\\Gamma+\\omega_0^2)A=f_0(\\cos\\delta+i\\sin\\delta)$$\nReal part: $(\\omega_0^2-\\omega_d^2)A=f_0\\cos\\delta$.\nImaginary part: $\\omega_d\\Gamma A=f_0\\sin\\delta$.\nSquaring both of these equations and adding them together yields:\n$$A^2[(\\omega_0^2-\\omega_d^2)+\\omega_d^2\\Gamma^2]=f_0^2$$\n$$A(\\omega_d)=\\frac{f_0}{\\sqrt{(\\omega_0^2-\\omega_d^2)+\\omega_d^2\\Gamma^2}}$$\nDividing the imaginary part by the real part yields:\n$$\\tan\\delta=\\frac{\\Gamma\\omega_d}{\\omega_0^2-\\omega_d^2}$$\n$$\\Rightarrow\\theta(t)=\\operatorname{Re}[z(t)]=A(\\omega_d)\\cos(\\omega_dt-\\delta(\\omega_d)) \\tag{1}$$\nWhere both $A(\\omega_d)$ and $\\delta(\\omega_d)$ are functions of $\\omega_d$.\nNo free parameter?! Actually, this is the a particular solution. The full solution (if we prepare the system in the “underdamped” mode) is:\n$$\\theta(t)=A(\\omega_d)\\cos(\\omega_dt-\\delta)+Be^{-\\Gamma t/2}\\cos(\\omega t+\\alpha)$$\nWhere the left side with amplitude $A$ is the steady state solution and the right side with amplitude $B$ will die out as $t\\to\\infty$.\nYou may be confused with so many different $\\omega$’s!! To clarify:\n$\\omega_0$ is the “natural angular frequency.” In our example with the rod, $\\omega_0=\\sqrt{3g/2l}$.\n$\\omega$: this frequency is lower if there is a drag force. It is defined by the equation $\\omega=\\sqrt{\\omega_0^2-\\Gamma^2/4}$.\n$\\omega_d$ is the frequency of the driving torque or force.",
+      "source": {
+        "filename": "L3.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 3"
+      },
+      "review_flags": [
+        "The source amplitude expressions omit the square on (ω₀² − ωd²). Check original equation before ingestion. The repeated equation opening this chunk is intentional overlap."
+      ]
+    },
+    {
+      "id": "MT_017",
+      "topic": "Driven Oscillations",
+      "section": "Driving a pendulum: mathematical equation of motion",
+      "content_type": "worked_example",
+      "text": "Example: Driving a pendulum\n$$\\vec F_{\\mathrm{DRAG}}=-b\\dot x\\hat x,\\qquad\\vec F_g=-mg\\hat y$$\n$$\\vec T=-T\\sin\\theta\\hat x+T\\cos\\theta\\hat y$$\nTake a small angle approximation: $\\sin\\theta\\approx\\theta=\\frac{x-d}{l}$ and $\\cos\\theta\\approx1$.\nThis implies:\n$$\\vec T\\approx-T\\frac{x-d}{l}\\hat x+T\\hat y$$\nIn the $\\hat x$ direction we have\n$$m\\ddot x=-b\\dot x-T\\frac{x-d}{l}$$\nand in the $\\hat y$ direction we have\n$$0=m\\ddot y=-mg+T$$\nwhere the force has to be zero because there is no vertical motion (assuming a small angle). We now know $mg=T$.\nSetting up our equation of motion we have\n$$m\\ddot x+b\\dot x+\\frac{mg}{l}x=\\frac{mg}{l}\\Delta\\sin\\omega_dt$$\n$$\\ddot x+\\frac bm\\dot x+\\frac gl x=\\frac{g\\Delta}{l}\\sin\\omega_dt$$\nTo compare with our previous solution, define $\\Gamma\\equiv b/m$, $\\omega_0^2\\equiv g/l$, and $f_0\\equiv g\\Delta/l$ to give\n$$\\ddot x+\\Gamma\\dot x+\\omega_0^2x=f_0\\sin\\omega_dt$$",
+      "source": {
+        "filename": "L3.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Example: Driving a pendulum"
+      },
+      "review_flags": [
+        "The relation d(t)=Δ sin(ωdt) and geometry are labelled only in the excluded diagram; the retained equations state the driving term but do not fully define all coordinates."
+      ]
+    },
+    {
+      "id": "MT_018",
+      "topic": "Driven Oscillations",
+      "section": "Drive-frequency limits and resonance",
+      "content_type": "explanation",
+      "text": "Let us examine the amplitude:\n$$A(\\omega_d)=\\frac{f_0}{\\sqrt{(\\omega_0^2-\\omega_d^2)+\\omega_d^2\\Gamma^2}}$$\nThere are a few cases we need to consider:\n(1) $\\omega_d\\to0$\n$$A(\\omega_d)=\\frac{f_0}{\\omega_0^2}=\\frac{g\\Delta/l}{g/l}=\\Delta$$\nThe amplitude will simply be the amplitude of the initial displacement. If the drive frequency is zero then $\\tan\\delta=0\\to\\delta=0$.\n(2) $\\omega_d\\to\\infty$\n$A(\\omega_d)\\Rightarrow0$ and $\\tan\\delta\\to\\infty$ therefore $\\delta=\\pi$.\nThere is a third possibility:\n(3) $\\omega_d\\approx\\omega_0$\nThis is called driving “on resonance.” Even a small $\\Delta$ can produce a large $A$, amplitude:\n$$A(\\omega_0)=\\frac{f_0}{\\omega_0\\Gamma}=\\frac{\\omega_0^2\\Delta}{\\omega_0\\Gamma}=\\frac{\\omega_0}{\\Gamma}\\Delta=Q\\Delta$$\nWhere $Q\\equiv\\omega_0/\\Gamma$ and is a large parameter which gives a large amplitude.",
+      "source": {
+        "filename": "L3.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "8.03 Lecture 3"
+      },
+      "review_flags": [
+        "Source repeats missing square in amplitude denominator. The high-frequency statement tan δ → ∞ is inconsistent with the preceding phase formula; retained."
+      ]
+    },
+    {
+      "id": "MT_019",
+      "topic": "Coupled Oscillators",
+      "section": "Normal modes and superposition",
+      "content_type": "definition",
+      "text": "Coupled oscillators\nIn general, the motion of coupled systems can be extremely complicated. Editors note: watch the video lectures to see examples of complicated coupled oscillators.\nThe “normal mode:” every part of the system is oscillating at the same phase and the same frequency. We will later realize the most general motion is a superposition of the normal modes. We can understand the system systematically step-by-step.\nIn general, coupled oscillators are complicated but there are easier cases we can solve, being guided by our physical intuition.",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Coupled oscillators"
+      },
+      "review_flags": [
+        "Source definition says same phase; later modes include opposite signs (relative phase π). Retained."
+      ]
+    },
+    {
+      "id": "MT_020",
+      "topic": "Coupled Oscillators",
+      "section": "Three-oscillator normal-mode solutions",
+      "content_type": "formula",
+      "text": "Where in Mode A we have $\\omega_A^2=k/m$ and in Mode B we have $\\omega_B^2=4k/(2m)=2k/m$.\nMode C: Where there is no force, and $\\omega_C=0$ because there is no oscillation. The whole system is simply translating.\nTo summarize:\nMode A:\n$$x_1=0,\\quad x_2=A\\cos(\\omega_At+\\phi_A),\\quad x_3=-A\\cos(\\omega_At+\\phi_A)$$\nMode B:\n$$x_1=B\\cos(\\omega_Bt+\\phi_B),\\quad x_2=-B\\cos(\\omega_Bt+\\phi_B),\\quad x_3=-B\\cos(\\omega_Bt+\\phi_B)$$\nMode C:\n$$x_1=x_2=x_3=c+vt$$\nTherefore the general solution is:\n$$x_1=0+B\\cos(\\omega_Bt+\\phi_B)+c+vt$$\n$$x_2=A\\cos(\\omega_At+\\phi_A)-B\\cos(\\omega_Bt+\\phi_B)+c+vt$$\n$$x_3=-A\\cos(\\omega_At+\\phi_A)-B\\cos(\\omega_Bt+\\phi_B)+c+vt$$\nWhere $A,B,C,\\phi_A,\\phi_B$ and $v$ are constants to be determined by the initial conditions. Here we have 3 second order differential equations with 6 unknown constants.",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 4"
+      },
+      "review_flags": [
+        "Original physical layout is diagram-only; retained algebraic mode summary. Source switches c to C in the list of constants."
+      ]
+    },
+    {
+      "id": "MT_021",
+      "topic": "Coupled Oscillators",
+      "section": "Matrix formulation and eigenvalue equation",
+      "content_type": "method",
+      "text": "$$2m\\ddot x_1=k(x_2-x_1)+k(x_3-x_1)$$\n$$m\\ddot x_2=k(x_1-x_2),\\qquad m\\ddot x_3=k(x_1-x_3)$$\nWe can reorganize:\n$$2m\\ddot x_1=-2kx_1+kx_2+kx_3$$\n$$m\\ddot x_2=kx_1-kx_2+0x_3$$\n$$m\\ddot x_3=kx_1+0x_2-kx_3$$\nNow our job is to solve the equations. It is possible to solve this coupled set of differential equations directly, but we can use a matrix as a tool to help us. We convert everything to matrices. Our equation of motion is now\n$$M\\ddot X=-KX$$\nwhere:\n$$M=\\begin{pmatrix}2m&0&0\\\\0&m&0\\\\0&0&m\\end{pmatrix},\\quad X=\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix},\\quad K=\\begin{pmatrix}2k&-k&-k\\\\-k&k&0\\\\-k&0&k\\end{pmatrix}$$\nWe go to complex notation where $X_j=\\operatorname{Re}[Z_j]$ and $Z\\equiv e^{i(\\omega t+\\phi)}A$ and $A$ is a column vector $(A_1,A_2,A_3)$.\nSolving the equation of motion:\n$$M\\ddot Z=-KZ$$\n$$M\\omega^2Z=KZ$$\n$$M\\omega^2A=KA$$\n$$\\omega^2A=M^{-1}KA$$\n$$\\Rightarrow(M^{-1}K-\\omega^2I)A=0$$\nWhere $I$ is the identity matrix. To have a solution we need to solve\n$$\\det[M^{-1}K-\\omega^2I]=0$$",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 4"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_022",
+      "topic": "Coupled Oscillators",
+      "section": "Characteristic determinant and normal frequencies",
+      "content_type": "derivation",
+      "text": "$$\\det[M^{-1}K-\\omega^2I]=0$$\n$$(M^{-1}K-\\omega^2I)=\\begin{pmatrix}k/m-\\omega^2&-k/(2m)&-k/(2m)\\\\-k/m&k/m-\\omega^2&0\\\\-k/m&0&k/m-\\omega^2\\end{pmatrix}$$\nDefine $\\omega_0^2\\equiv k/m$.\n$$\\det\\begin{pmatrix}\\omega_0^2-\\omega^2&-\\omega_0^2/2&-\\omega_0^2/2\\\\-\\omega_0^2&\\omega_0^2-\\omega^2&0\\\\-\\omega_0^2&0&\\omega_0^2-\\omega^2\\end{pmatrix}=0$$\n$$(\\omega_0^2-\\omega^2)^3-\\frac12\\omega_0^4(\\omega_0^2-\\omega^2)-\\frac12\\omega_0^4(\\omega_0^2-\\omega^2)=0$$\n$$(\\omega_0^2-\\omega^2)(\\omega_0^4-2\\omega_0^2\\omega^2+\\omega^4-\\omega_0^4)=0$$\n$$(\\omega_0^2-\\omega^2)\\omega^2(\\omega^2-2\\omega_0^2)=0$$\n$$\\Rightarrow\\omega=\\omega_0,\\sqrt2\\omega_0,0$$\n$$\\omega=\\sqrt{k/m},\\sqrt{2k/m},0$$\nWe get the same result!",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 4"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_023",
+      "topic": "Coupled Oscillators",
+      "section": "Eigenvectors and relative mode amplitudes",
+      "content_type": "worked_example",
+      "text": "To get the relative amplitude of a normal mode: Put in the normal mode frequency you get in the equation $(M^{-1}K-\\omega^2I)A=0$. For example: take Mode B where $\\omega=\\omega_B=\\sqrt{2k/m}$.\n$$0=2kA_1+kA_2+kA_3$$\n$$0=kA_1+kA_2+0,\\qquad0=kA_1+0+kA_3\\Rightarrow A_1=-A_2=-A_3$$\nIn Mode B we had\n$$x_1=B\\cos(\\omega_Bt+\\phi_B),\\quad x_2=-B\\cos(\\omega_Bt+\\phi_B),\\quad x_3=-B\\cos(\\omega_Bt+\\phi_B)$$\nor\n$$X=\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}=B\\begin{pmatrix}1\\\\-1\\\\-1\\end{pmatrix}\\cos(\\omega_Bt+\\phi_B)$$\nIt turns out this is just the simple harmonic oscillator!\nTake Mode A as an example where $\\omega=\\omega_A=\\sqrt{k/m}$. Plug in this frequency (into the equation $(M^{-1}K-\\omega^2I)A=0$) to solve: $A_1=0$ and $A_2=-A_3$.\n$$x_1=0,\\quad x_2=A\\cos(\\omega_At+\\phi_A),\\quad x_3=-A\\cos(\\omega_At+\\phi_A)$$",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          4
+        ],
+        "section": "8.03 Lecture 4"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_024",
+      "topic": "Coupled Oscillators",
+      "section": "Alternative coordinates and characteristic determinant",
+      "content_type": "derivation",
+      "text": "There is an alternative way we can solve for the normal modes. We can define the length of the spring as $l_0$ and define a new origin.\n$$2m\\ddot x_1=k(x_2-x_1-l_0)+k(x_3-x_1-l_0)$$\n$$m\\ddot x_2=k(x_1-x_2+l_0),\\qquad m\\ddot x_3=k(x_1-x_3+l_0)$$\nRedefine the $x_2$ and $x_3$ coordinates:\n$$x'_2=x_2-l_0,\\qquad x'_3=x_3-l_0$$\nNow we have\n$$2m\\ddot x_1=k(x'_2-x_1)+k(x'_3-x_1)$$\n$$m\\ddot x'_2=k(x_1-x'_2),\\quad m\\ddot x'_3=k(x_1-x'_3)$$\nReorganizing:\n$$2m\\ddot x_1=-2kx_1+kx'_2+kx'_3$$\n$$m\\ddot x'_2=kx_1-kx'_2+0x'_3$$\n$$m\\ddot x'_3=kx_1+0x'_2-kx'_3$$\nNow use the definition of normal mode:\n$$\\begin{pmatrix}x_1\\\\x'_2\\\\x'_3\\end{pmatrix}=\\operatorname{Re}\\left[\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}e^{i(\\omega t+\\phi)}\\right]$$\n$$-2m\\omega^2A_1=-2kA_1+kA_2+kA_3$$\n$$-m\\omega^2A_2=kA_1-kA_2+0A_2$$\n$$-m\\omega^2A_3=kA_1+0A_2-kA_3$$\n$$\\Rightarrow0=(-2k+2m\\omega^2)A_1+kA_2+kA_3$$\n$$0=kA_1+(m\\omega^2-k)A_2+0A_3$$\n$$0=KA_1+0A_2+(m\\omega^2-k)A_3$$\nRewrite in matrix notation:\n$$\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}=0$$\nTo get a solution we need to solve the equation where the determinant of the left matrix is zero.\n$$\\det\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}=0$$\n$$(2m\\omega^2-2k)(m\\omega^2-k)^2-2k^2(m\\omega^2-k)=0$$\n$$(m\\omega^2-k)[(2m\\omega^2-2k)(m\\omega^2-k)-2k^2]=0$$\n$$(m\\omega^2-k)\\omega^2(2m^2\\omega^2-4km)=0$$\n$$\\omega=\\sqrt{2k/m},\\sqrt{k/m},0$$\nGet the same result!",
+      "source": {
+        "filename": "L4.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "8.03 Lecture 4"
+      },
+      "review_flags": [
+        "Source has 0A2 instead of 0A3 in one line and uppercase K in a scalar coefficient; retained. New coordinate origin is diagram-dependent; retained coordinate substitutions explicitly stated in text."
+      ]
+    },
+    {
+      "id": "MT_025",
+      "topic": "Coupled Oscillators",
+      "section": "Two coupled oscillators: small-angle equations",
+      "content_type": "derivation",
+      "text": "Neither block is initially moving, but the second block is displaced at a small angle at $t=0$. There is no drag force, the springs are ideal. We want to predict the motion at arbitrary times.\nDefine the coordinate system where $\\vec x_1$ and $\\vec x_2$ are measured from the equilibrium position. The $\\hat x$ direction is to the right and the $\\hat y$ direction is up.\n$\\hat y$ direction: $m\\ddot y_1=T_1\\cos\\theta_1-mg$.\n$\\hat x$ direction: $m\\ddot x_1=-T_1\\sin\\theta_1+k(x_2-x_1)$.\nImplementing the small angle approximation: $\\Rightarrow\\cos\\theta_1\\approx1$, $\\sin\\theta_1\\approx\\theta_1$.\nFrom the $\\hat y$ direction we get $T_1=mg$.\n$$m\\ddot x_1=-T_1\\theta_1+k(x_2-x_1)$$\n$$=-mg\\frac{x_1}{l}k(x_2-x_1)$$\n$$m\\ddot x_1=-\\left(k+\\frac{mg}{l}\\right)x_1+kx_2$$\nSimilarly\n$$m\\ddot x_2=kx_1-\\left(k+\\frac{mg}{l}\\right)x_2$$",
+      "source": {
+        "filename": "L5.pdf",
+        "pages": [
+          1
+        ],
+        "section": "8.03 Lecture 5"
+      },
+      "review_flags": [
+        "Source appears to omit a plus sign between the gravitational and spring terms in the intermediate equation. Preserved. Physical layout and x0 label are diagram-only; equations retained as mathematical statements."
+      ]
+    },
+    {
+      "id": "MT_026",
+      "topic": "Coupled Oscillators",
+      "section": "Two-by-two eigenvalue problem",
+      "content_type": "derivation",
+      "text": "Convert everything to matrix form (recall $M\\ddot X=-KX$):\n$$X=\\begin{pmatrix}x_1\\\\x_2\\end{pmatrix},\\quad K=\\begin{pmatrix}k+mg/l&-k\\\\-k&k+mg/l\\end{pmatrix},\\quad M=\\begin{pmatrix}m&0\\\\0&m\\end{pmatrix}$$\n$$M^{-1}K=\\begin{pmatrix}k/m+g/l&-k/m\\\\-k/m&k/m+g/l\\end{pmatrix}$$\nOur equation of motion is $\\ddot X=-M^{-1}KX$. We need to solve the eigenvalue problem. This is easiest if we switch to complex notation, define: $X=\\operatorname{Re}[Z]$ and $Z=e^{i(\\omega t+\\phi)}A$. The equation of motion becomes\n$$\\omega^2A=M^{-1}KA$$\nand we need to solve\n$$\\det(M^{-1}K-\\omega^2I)A=0$$\n$$M^{-1}K-\\omega^2I=\\begin{pmatrix}g/l+k/m-\\omega^2&-k/m\\\\-k/m&g/l+k/m-\\omega^2\\end{pmatrix}$$\n$$(g/l+k/m-\\omega^2)^2-(k/m)^2=0$$\n$$(g/l+k/m-\\omega^2)=\\pm(k/m)$$\n$$\\omega^2=\\frac gl,\\frac gl+\\frac{2k}{m}$$\nWhere we define $\\omega_1^2$ as the first and $\\omega_2^2$ as the second solution.",
+      "source": {
+        "filename": "L5.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 5"
+      },
+      "review_flags": [
+        "Source writes an extra A after the determinant in the characteristic equation. Preserved."
+      ]
+    },
+    {
+      "id": "MT_027",
+      "topic": "Coupled Oscillators",
+      "section": "Eigenvectors and initial-value solution",
+      "content_type": "worked_example",
+      "text": "First examine 1: $\\omega^2=g/l$.\n$$(M^{-1}K-\\omega^2I)A=\\begin{pmatrix}k/m&-k/m\\\\-k/m&k/m\\end{pmatrix}\\begin{pmatrix}A_1\\\\A_2\\end{pmatrix}=0\\Rightarrow A^{(1)}=\\begin{pmatrix}1\\\\1\\end{pmatrix}$$\nNext examine 2: $\\omega^2=g/l+2k/m$.\n$$(M^{-1}K-\\omega^2I)A=\\begin{pmatrix}-k/m&-k/m\\\\-k/m&-k/m\\end{pmatrix}\\begin{pmatrix}A_1\\\\A_2\\end{pmatrix}=0\\Rightarrow A^{(2)}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\nGo back to $X$: $X=\\operatorname{Re}[Z]=\\operatorname{Re}[e^{i(\\omega t+\\phi)}A]$.\n$$X^{(1)}=\\cos(\\omega_1t+\\phi_1)A^{(1)},\\quad X^{(2)}=\\cos(\\omega_2t+\\phi_2)A^{(2)}$$\nWhere $\\omega_1\\equiv\\sqrt{g/l}$ and $\\omega_2\\equiv\\sqrt{g/l+2k/m}$ as above. The full solution is then:\n$$x_1=\\alpha\\cos(\\omega_1t+\\phi_1)+\\beta\\cos(\\omega_2t+\\phi_2)$$\n$$x_2=\\alpha\\cos(\\omega_1t+\\phi_1)-\\beta\\cos(\\omega_2t+\\phi_2)$$\nWhere the initial conditions can be used to determine $\\alpha,\\beta,\\phi_1,\\phi_2$. Implementing our initial conditions from above we find:\n$$\\alpha=x_0/2,\\quad\\beta=-x_0/2,\\quad\\phi_1=\\phi_2=0$$\nRewriting our full solution:\n$$x_1=\\frac{x_0}{2}(\\cos\\omega_1t-\\cos\\omega_2t)$$\n$$x_2=\\frac{x_0}{2}(\\cos\\omega_1t+\\cos\\omega_2t)$$",
+      "source": {
+        "filename": "L5.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 5"
+      },
+      "review_flags": [
+        "The initial displacement x0 is defined in the excluded diagram on page 1; the resulting mathematical solution is retained, but the diagram-only initial-condition labels are not transcribed."
+      ]
+    },
+    {
+      "id": "MT_028",
+      "topic": "Coupled Oscillators",
+      "section": "Beats and trigonometric identities",
+      "content_type": "derivation",
+      "text": "Full solution:\n$$x_1=\\frac{x_0}{2}(\\cos\\omega_1t-\\cos\\omega_2t),\\qquad x_2=\\frac{x_0}{2}(\\cos\\omega_1t+\\cos\\omega_2t)$$\nOr if we implement some trig identities:\n$$x_1=-x_0\\sin\\left(\\frac{\\omega_1+\\omega_2}{2}t\\right)\\sin\\left(\\frac{\\omega_1-\\omega_2}{2}t\\right)$$\n$$x_2=x_0\\cos\\left(\\frac{\\omega_1+\\omega_2}{2}t\\right)\\cos\\left(\\frac{\\omega_1-\\omega_2}{2}t\\right)$$\nIf $\\omega_1\\approx\\omega_2$ (e.g. $\\omega_1=0.9\\omega_2$)\n$$\\frac{\\omega_1+\\omega_2}{2}=.95\\omega_2,\\qquad\\frac{\\omega_1-\\omega_2}{2}=-0.05\\omega_2$$\nWe get two distinct waves: a carrier (high frequency) and the “beat” (low frequency).",
+      "source": {
+        "filename": "L5.pdf",
+        "pages": [
+          3
+        ],
+        "section": "8.03 Lecture 5"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_029",
+      "topic": "Coupled Oscillators",
+      "section": "Normal coordinates and decoupling",
+      "content_type": "method",
+      "text": "We can define a “normal coordinate:”\n$$U=\\begin{pmatrix}U_1\\\\U_2\\end{pmatrix}\\equiv\\begin{pmatrix}x_1+x_2\\\\x_1-x_2\\end{pmatrix}$$\n$$U_1=2A\\cos(\\omega_At+\\phi_1),\\qquad U_2=2B\\cos(\\omega_Bt+\\phi_2)$$\n$$m(\\ddot x_1+\\ddot x_2)=-\\left(\\frac{mg}{l}\\right)(x_1+x_2)$$\n$$m(\\ddot x_1-\\ddot x_2)=-\\left(\\frac{mg}{l}+2k\\right)(x_1-x_2)$$\nWe’ve successfully decoupled the equations of motion!\n$$\\Rightarrow m\\ddot U_1=-\\left(\\frac{mg}{l}\\right)U_1$$\n$$m\\ddot U_2=-\\left(\\frac{mg}{l}+2k\\right)U_2$$\nWhere $U_1$ (and $U_2$) are oscillating harmonically at $\\omega_1$ (and $\\omega_2$)!!!!",
+      "source": {
+        "filename": "L5.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 5"
+      },
+      "review_flags": [
+        "Source uses ωA/ωB and A/B here rather than the previous ω1/ω2 and α/β; retained."
+      ]
+    },
+    {
+      "id": "MT_030",
+      "topic": "Coupled Oscillators",
+      "section": "Arbitrary and normal-mode excitation",
+      "content_type": "explanation",
+      "text": "Arbitrary Excitation | Normal Mode Excitation\nMotion: Not Harmonic | Harmonic\nAmplitude Ratio: Varies | Constant\nEnergy: Migrates | stays",
+      "source": {
+        "filename": "L6.pdf",
+        "pages": [
+          1
+        ],
+        "section": "8.03 Lecture 6"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_031",
+      "topic": "Coupled Oscillators",
+      "section": "Driven coupled oscillators: matrix equation",
+      "content_type": "derivation",
+      "text": "Next we will look at driven coupled oscillators.\nLast time: We solved the normal mode of this system. Now we would like to add a driving force on left mass.\n$$\\vec F_d=F_0\\cos(\\omega_dt)\\hat x$$\nEquations of motion:\n$$m\\ddot x_1=-\\left(k+\\frac{mg}{l}\\right)x_1+kx_2+F_0\\cos(\\omega_dt)$$\n$$m\\ddot x_2=kx_1-\\left(k+\\frac{mg}{l}\\right)x_2$$\nPutting the equation of motion into matrix form we have:\n$$M\\ddot X=-KX+F\\cos(\\omega_dt)$$\nwhere\n$$M=\\begin{pmatrix}m&0\\\\0&m\\end{pmatrix},\\quad K=\\begin{pmatrix}k+mg/l&-k\\\\-k&k+mg/l\\end{pmatrix},\\quad X=\\begin{pmatrix}x_1\\\\x_2\\end{pmatrix}$$\n$$\\Rightarrow\\ddot X=-M^{-1}KX+M^{-1}F\\cos(\\omega_dt)$$\n$$M^{-1}K=\\begin{pmatrix}k/m+g/l&-k/m\\\\-k/m&k/m+g/l\\end{pmatrix},\\quad M^{-1}F=\\begin{pmatrix}F_0/m\\\\0\\end{pmatrix}$$",
+      "source": {
+        "filename": "L6.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 6"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_032",
+      "topic": "Coupled Oscillators",
+      "section": "Homogeneous and particular solutions using complex notation",
+      "content_type": "method",
+      "text": "Last time we solved the homogeneous equation:\n$$\\det(M^{-1}K-\\omega^2I)=0$$\nRecall the solutions:\n$$\\omega_1^2=\\frac gl,\\quad A^{(1)}=\\begin{pmatrix}1\\\\1\\end{pmatrix},\\qquad\\omega_2^2=\\frac gl+\\frac{2k}{m},\\quad A^{(2)}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n$$\\det(M^{-1}K-\\omega^2I)=(\\omega^2-\\omega_1^2)(\\omega^2-\\omega_2^2)=0$$\nHomogeneous solution:\n$$x=\\alpha\\begin{pmatrix}1\\\\1\\end{pmatrix}\\cos(\\omega_1t+\\phi_1)+\\beta\\begin{pmatrix}1\\\\-1\\end{pmatrix}\\cos(\\omega_2t+\\phi_2)$$\nNow we have an additional driving force:\n$$\\ddot X+M^{-1}KX=M^{-1}F\\cos(\\omega_dt)$$\nSimilar to driven oscillator problem, we want to eliminate the $\\cos(\\omega_dt)$ term...\nGo to complex notation: $X=\\operatorname{Re}[Z]$.\n$$\\ddot Z+M^{-1}KZ=M^{-1}Fe^{i\\omega_dt}$$\nGuess: $Z=Be^{i\\omega_dt}$ where $B=\\begin{pmatrix}B_1\\\\B_2\\end{pmatrix}$.\nPlug our guess for $Z$ into the equation:\n$$\\Rightarrow(M^{-1}K-\\omega_d^2I)Be^{i\\omega_dt}=M^{-1}Fe^{i\\omega_dt}$$\n$$\\Rightarrow(M^{-1}K-\\omega_d^2I)B=M^{-1}F$$",
+      "source": {
+        "filename": "L6.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 6"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_033",
+      "topic": "Coupled Oscillators",
+      "section": "Cramer’s rule for driven coupled oscillators",
+      "content_type": "method",
+      "text": "These are just two simultaneous equations:\n$$\\begin{pmatrix}k/m+g/l-\\omega_d^2&-k/m\\\\-k/m&k/m+g/l-\\omega_d^2\\end{pmatrix}\\begin{pmatrix}B_1\\\\B_2\\end{pmatrix}=\\begin{pmatrix}F_0/m\\\\0\\end{pmatrix}$$\n$$\\left(\\frac km+\\frac gl-\\omega_d^2\\right)B_1-\\frac km B_2=\\frac{F_0}{m}$$\n$$-\\frac km B_1+\\left(\\frac km+\\frac gl-\\omega_d^2\\right)B_2=0$$\nWe can go ahead and solve it directly to get $B_1$ and $B_2$ or we can use “Cramer’s Rule” which is a useful rule when solving a large number of coupled oscillators.\nFirst define:\n$$\\overleftrightarrow E=\\begin{pmatrix}k/m+g/l-\\omega_d^2&-k/m\\\\-k/m&k/m+g/l-\\omega_d^2\\end{pmatrix},\\quad\\vec D=\\begin{pmatrix}F_0/m\\\\0\\end{pmatrix}$$\nTo use Cramer’s rule, use one column from $\\overleftrightarrow E$ and $\\vec D$.\n$$B_1=\\frac{(\\vec D)()} {\\det\\overleftrightarrow E}=\\frac{\\begin{vmatrix}F_0/m&-k/m\\\\0&k/m+g/l-\\omega_d^2\\end{vmatrix}}{(\\omega_d^2-\\omega_1^2)(\\omega_d^2-\\omega_2^2)}=\\frac{(F_0/m)(k/m+g/l-\\omega_d^2)}{(\\omega_d^2-\\omega_1^2)(\\omega_d^2-\\omega_2^2)}$$\nWhich explodes when $\\omega_d=\\omega_1,\\omega_2$ which are the frequencies of the normal modes. Similarly:\n$$B_2=\\frac{()(\\vec D)}{\\det\\overleftrightarrow E}=\\frac{\\begin{vmatrix}k/m+g/l-\\omega_d^2&F_0/m\\\\-k/m&0\\end{vmatrix}}{(\\omega_d^2-\\omega_1^2)(\\omega_d^2-\\omega_2^2)}=\\frac{(F_0/m)(k/m)}{(\\omega_d^2-\\omega_1^2)(\\omega_d^2-\\omega_2^2)}$$",
+      "source": {
+        "filename": "L6.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 6"
+      },
+      "review_flags": [
+        "Source uses empty parentheses as shorthand for unchanged columns in Cramer’s rule; preserved. Determinant notation applied to displayed numerator matrices."
+      ]
+    },
+    {
+      "id": "MT_034",
+      "topic": "Coupled Oscillators",
+      "section": "Resonant amplitude ratios and full solution",
+      "content_type": "explanation",
+      "text": "$$\\frac{B_1}{B_2}=\\frac{k/m+g/l-\\omega_d^2}{k/m}$$\n(1) $\\omega_d^2=\\omega_1^2=g/l\\Rightarrow B_1/B_2=1$.\n(2) $\\omega_d^2=\\omega_2^2=g/l+2k/m\\Rightarrow B_1/B_2=-1$.\nFull solution:\n$$x_1=\\alpha\\cos(\\omega_1t+\\phi_1)+\\beta\\cos(\\omega_2t+\\phi_2)+B_1\\cos(\\omega_dt)$$\n$$x_2=\\alpha\\cos(\\omega_1t+\\phi_1)-\\beta\\cos(\\omega_2t+\\phi_2)+B_2\\cos(\\omega_dt)$$\nWhere the term with $B$ amplitude is the particular solution and the terms with $\\alpha$ and $\\beta$ amplitude are the homogeneous solution.",
+      "source": {
+        "filename": "L6.pdf",
+        "pages": [
+          3
+        ],
+        "section": "8.03 Lecture 6"
+      },
+      "review_flags": [
+        "At exact resonant frequencies the preceding amplitude expressions diverge; source gives ratios as equalities rather than limits. Preserved."
+      ]
+    },
+    {
+      "id": "MT_035",
+      "topic": "Symmetry and Normal Modes",
+      "section": "Reflection symmetry and commutators",
+      "content_type": "derivation",
+      "text": "Symmetry is a very important concept in physics, mathematics and art! In the example we just discussed, we solved the eigenvalue problem $(M^{-1}K)A=\\omega_2A$. We get normal mode frequencies, and amplitude ratios. In fact, we can find the normal modes much easier by symmetry.\nThis system is invariant under reflection! (Physics is unchanged) when we:\n$$x_1\\to-x_2,\\qquad x_2\\to-x_1$$\nThis means that if $x(t)=\\begin{pmatrix}x_1(t)\\\\x_t(t)\\end{pmatrix}$ is a solution then $\\tilde x(t)=\\begin{pmatrix}-x_2(t)\\\\-x_1(t)\\end{pmatrix}$ is also a solution.\nTo describe this mathematically, we define the “symmetry matrix” $S=\\begin{pmatrix}0&-1\\\\-1&0\\end{pmatrix}$ and we have $\\tilde x(t)=Sx(t)$.\nOriginal equation of motion:\n$$\\ddot x(t)=-M^{-1}kx(t)\\quad\\text{where }x(t)=A\\cos(\\omega t+\\phi)\\text{ is a solution} \\tag{1}$$\nIf $\\tilde x(t)=Sx(t)$ is also a solution, then\n$$\\ddot{\\tilde x}(t)=-M^{-1}k\\tilde x(t)$$\n$$\\Rightarrow S\\ddot x(t)=-M^{-1}kSx(t)$$\nWe also know (from multiplying equation 1 by S):\n$$S\\ddot x(t)=-SM^{-1}kx(t)$$\nTherefore we can derive the condition: if $SM^{-1}k=M^{-1}kS\\Rightarrow\\tilde x$ is also a solution.\nTo introduce a new term, we ask “Does $S$ commute with $M^{-1}k$?” Essentially we’re asking if we can pull $S$ through $M^{-1}k$. Mathematically, we denote this\n$$[S,M^{-1}k]=0$$\nWhere the commutator is defined $[A,B]\\equiv AB-BA$. If the commutator is zero, we say the matrices commute.",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": [
+        "Rendered page 1 prints x_t(t) as the second vector component and appears to print ω₂ instead of ω² in the opening eigenvalue equation; both retained. Source uses lower-case k for stiffness matrix in later equations."
+      ]
+    },
+    {
+      "id": "MT_036",
+      "topic": "Symmetry and Normal Modes",
+      "section": "Shared eigenvectors and symmetry eigenvalues",
+      "content_type": "method",
+      "text": "If $x(t)=A^{(1)}\\cos\\omega_1t$ and $\\omega_1\\ne\\omega_2$,\n$$\\tilde x(t)\\propto A^{(1)}\\cos\\omega_1t$$\nAny solution oscillatory with $\\omega_1$ must be proportional to $A^{(1)}$.\n$$Sx(t)=SA^{(1)}\\cos\\omega_1t\\propto A^{(1)}\\cos\\omega_1t$$\n$$\\Rightarrow SA^{(1)}=\\beta_1A^{(1)},\\quad\\text{similarly }SA^{(2)}=\\beta_2A^{(2)}$$\n$A^{(1)}$ and $A^{(2)}$ are also eigenvectors of $S$!! This means that they are solutions of the eigenvalue problem $SA=\\beta A$. Now we can run the logic in the opposite direction: Given (i) $SA=\\beta A$ and (ii) $[S,M^{-1}k]=0$ then we can say:\n$$SM^{-1}kA=M^{-1}kSA=\\beta M^{-1}kA$$\nWe’ve learned that $M^{-1}kA$ is an eigenvector of $S$ with the same eigenvalue as $A$.\nIf the eigenvalues of $S$ are different, then: $M^{-1}kA\\propto A$ and $A$ is also an eigenvector of $M^{-1}kA$!!\nNow instead of solving the difficult equation\n$$M^{-1}kA^{(n)}=\\omega_{(n)}^2A^{(n)}$$\nWe can solve\n$$SA^{(n)}=\\beta_n A^{(n)}$$\nwhich is much easier to solve!\nWe know $S^2=I$ so\n$$S^2A^{(n)}=\\beta_n^2A^{(n)}=A^{(n)}\\Rightarrow\\beta_n=\\pm1$$\nUse this fact to get $A^{(n)}$:\n$$\\beta_1=-1\\Rightarrow A^{(1)}=\\begin{pmatrix}1\\\\1\\end{pmatrix},\\qquad\\beta_2=1\\Rightarrow A^{(2)}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n$$\\Rightarrow\\text{ use }M^{-1}kA^{(n)}=\\omega_{(n)}^2A^{(n)}\\text{ to find }\\omega_{(n)}^2$$\nWhat we have learned here:\n(1.) We can find the normal modes by solving the eigenvalue problem for the symmetry matrix, $S$, instead of $M^{-1}k$ (given that $SM^{-1}k=M^{-1}kS$ or $[S,M^{-1}k]=0$).\n(2.) This is a remarkable result: All two component system satisfy $SM^{-1}k=M^{-1}kS$ and therefore they all have the same eigenvectors!!! Once you’ve solved one, you have solved them all.",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": [
+        "The final statement overgeneralises: reflection symmetry is required; arbitrary two-component systems need not commute with S. Earlier sentence says eigenvector of M⁻¹kA rather than M⁻¹k; retained."
+      ]
+    },
+    {
+      "id": "MT_037",
+      "topic": "Discrete Waves",
+      "section": "Infinite spring chain and matrix equation",
+      "content_type": "derivation",
+      "text": "Now we want to move onto an infinite number of coupled oscillators.\nThe masses are constrained to move only in the $x$ direction. The springs are ideal, they have a spring constant, $k$, and a natural length, $a$. We can write down the equation of motion for the $j$th mass:\n$$m\\ddot x_j=-k(x_j-x_{j-1})-k(x_j-x_{j+1})=kx_{j-1}-2kx_j+kx_{j+1}$$\n$$\\Rightarrow x_j=A_j\\cos(\\omega t+\\phi)=\\operatorname{Re}[A_je^{i(\\omega t+\\phi)}]$$\n$$M=\\begin{pmatrix}\\ddots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&m&0&0&\\cdots&\\cdots\\\\\\cdots&0&m&0&\\cdots&\\cdots\\\\\\cdots&0&0&m&\\cdots&\\cdots\\\\&\\vdots&\\vdots&\\vdots&m&\\end{pmatrix}$$\n$$M^{-1}k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&0&-k/m&2k/m&-k/m&0&\\cdots\\\\\\cdots&0&0&-k/m&2k/m&-k/m&\\cdots\\\\\\cdots&0&0&0&-k/m&2k/m&-k/m\\\\\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\ddots\\end{pmatrix},\\quad A=\\begin{pmatrix}\\vdots\\\\A_j\\\\A_{j+1}\\\\\\vdots\\end{pmatrix}$$\nProblem: we don’t know how to solve an $\\infty\\times\\infty$ dimension matrix...Use symmetry!",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          3
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": [
+        "Infinite matrices represented by their displayed finite patterns and ellipses; exact placement of decorative ellipses is not preserved."
+      ]
+    },
+    {
+      "id": "MT_038",
+      "topic": "Symmetry and Normal Modes",
+      "section": "Space translation symmetry and eigenvectors",
+      "content_type": "derivation",
+      "text": "We have already discussed reflection symmetry, now we will discuss space translation symmetry. If we move the system of springs by $a$ to the left the physics of our system should be unchanged.\n$$A'=SA\\quad\\text{where }S=\\begin{pmatrix}0&1&0&0&\\cdots\\\\0&0&1&0&\\cdots\\\\0&0&0&1&\\cdots\\\\\\vdots&\\vdots&\\vdots&\\vdots&1\\end{pmatrix}$$\n$S$ here is an infinite dimensional matrix with 1s along the next to diagonal.\nWe want to find the eigenvalues of $S$. We need to solve $A'=SA=\\beta A$.\n$$A=\\begin{pmatrix}\\vdots\\\\A_j\\\\A_{j+1}\\\\A_{j+2}\\\\\\vdots\\end{pmatrix},\\qquad SA=\\begin{pmatrix}\\vdots\\\\A_{j+1}\\\\A_{j+2}\\\\A_{j+3}\\\\\\vdots\\end{pmatrix}$$\nIn this case $A'_j=\\beta A_j=A_{j+1}$.\nWe don’t yet know what $\\beta$ is but we know if $A_0=1$, $A_1=\\beta$, $A_2=\\beta^2$ and so on until $A_j=\\beta^j$.\nThis works for all non-zero values of $\\beta$. We get an $\\infty$ number of normal modes (and eigenvalues).\nDoes this make sense? Yes, because we have an infinite number of degrees of freedom! Now we have normal modes and eigenvectors.",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_039",
+      "topic": "Discrete Waves",
+      "section": "Spring-chain dispersion relation",
+      "content_type": "derivation",
+      "text": "From previous discussion: If $[S,M^{-1}k]=0$ and eigenvalues are all different we know that $S$ and $M^{-1}k$ share the same eigenvectors. To get the corresponding angular frequency:\n$$M^{-1}kA=\\omega^2A$$\n$$\\omega^2A_j=\\frac{-k}{m}A_{j-1}+\\frac{2k}{m}A_j+\\frac{-k}{m}A_{j+1}=\\omega_0^2(-A_{j-1}+2A_j-A_{j+1})$$\nWhere $\\omega_0^2\\equiv k/m$.\nSince $A_j\\propto\\beta^j$:\n$$\\omega^2\\beta^j=\\omega_0^2(-\\beta^{j-1}+2\\beta^j-\\beta^{j+1})$$\n$$\\omega^2=\\omega_0^2(-1/\\beta+2-\\beta)=\\omega_0^2(2-(\\beta+\\beta^{-1}))$$\n$\\beta$ can have any value, however, if $|\\beta|\\ne1$ the amplitude goes to infinity because $A_j\\propto\\beta^j$. Also, $\\beta=b$ and $\\beta=1/b$ gives the same angular frequency.\nConsider the $|\\beta|=1$ case:\n$$\\beta=e^{ika},\\quad A_j\\propto e^{ijka}$$\nIf we plug this expression for $\\beta$ into our expression for $\\omega^2$ we get:\n$$\\omega^2=\\omega_0^2(2-(e^{ika}+e^{-ika}))=2\\omega_0^2(1-\\cos ka)$$\nThis equation is known as a “dispersion relation” because it relates the wave number $k$ and the frequency $\\omega$.",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": [
+        "The source uses k both for spring constant and wavenumber; preserved."
+      ]
+    },
+    {
+      "id": "MT_040",
+      "topic": "Discrete Waves",
+      "section": "Properties of the dispersion relation and standing modes",
+      "content_type": "explanation",
+      "text": "Dispersion relation: $\\omega^2=2\\omega_0^2(1-\\cos ka)$.\nLet’s study this equation further:\n(1) There are an infinite number of normal modes: Each $k$ gives a normal mode.\n(2) Amplitude: $A_j=\\frac1{2i}(e^{ijka}-e^{-ijka})=\\sin jka$ (to make $A_j$ real).\nSince both $A_j=\\beta^j=e^{ijka}$ and $A_{-j}$ are eigenvectors of $M^{-1}k$ with eigenvalue $\\omega^2=2\\omega_0^2(1-\\cos ka)\\Rightarrow$ linear combinations of them are also eigenvectors of $M^{-1}k$! (see Georgi pg. 113)\n(3) Maximum frequency: $\\omega^2=4\\omega_0^2\\to$ which occurs when $\\cos ka=-1$.\n(4) $\\cos ka=1$ or $\\beta=1$ gives the minimum frequency: $\\omega^2=0$. Physically this means all masses are moving in the same direction.\nAll possible motions: linear combinations of all normal modes. Each normal mode: standing waves.",
+      "source": {
+        "filename": "L7.pdf",
+        "pages": [
+          5
+        ],
+        "section": "8.03 Lecture 7"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_041",
+      "topic": "Symmetry and Normal Modes",
+      "section": "Translation invariance for infinitely many oscillators",
+      "content_type": "explanation",
+      "text": "And we go from $N$ coupled equations of motion to an infinite number of coupled equations of motion. Idea: we can make use of the “Space Translation Invariance”. This symmetry can be translated into mathematics: $A'=SA$ such that $A'_j=A_{j+1}$.\nIf $A$ is an eigenvector of $S$:\n$$SA=\\beta A$$\n$$A'_j=\\beta A_j=A_{j+1}$$\n$$A_j=\\beta^j A_0\\propto\\beta^j$$\nConsider $\\beta=e^{ika}$ (Recall: we need $|\\beta|=1$ so that $A_j$ does not go to $\\infty$ when $j\\to\\infty$).\nWe get $A_j\\propto e^{ijka}$.",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          1
+        ],
+        "section": "8.03 Lecture 8"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_042",
+      "topic": "Discrete Waves",
+      "section": "Transverse oscillations of particles on a string",
+      "content_type": "derivation",
+      "text": "A lot of point-like massive particles connected by a massless string, separated a distance $a$. These particles can only move up and down. We have constant tension $T$ and small vibrations. Question: what will be the resulting motion of the system?\nAssume $y_j\\ll a\\Rightarrow(\\theta_1,\\theta_2)\\ll1$.\nHorizontal direction: $m\\ddot x_j=-T\\cos\\theta_1+T\\cos\\theta_2$.\nVertical direction: $m\\ddot y_j=-T\\sin\\theta_1-T\\sin\\theta_2$.\nSince $\\theta_1$ and $\\theta_2$ are small $\\Rightarrow\\cos\\theta\\approx1$ and $\\sin\\theta\\approx\\theta$.\n$$m\\ddot x_j=-T+T=0\\quad\\text{(No motion in the horizontal direction)}$$\n$$m\\ddot y_j=-T(\\sin\\theta_1+\\sin\\theta_2)\\approx-T\\left(\\frac{y_j-y_{j-1}}a+\\frac{y_j-y_{j+1}}a\\right)$$\n$$m\\ddot y_j=\\frac Ta(y_{j-1}-2y_j+y_{j+1})$$",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 8"
+      },
+      "review_flags": [
+        "Angles θ1 and θ2 are labelled in the excluded force diagram; the subsequent algebra states the relevant displacement differences."
+      ]
+    },
+    {
+      "id": "MT_043",
+      "topic": "Discrete Waves",
+      "section": "String normal modes and discrete dispersion relation",
+      "content_type": "derivation",
+      "text": "Normal modes: $y_j=\\operatorname{Re}[A_je^{i(\\omega t+\\phi)}]$.\nFrom the $S$ matrix, the eigenvectors are $A=\\begin{pmatrix}\\vdots\\\\A_j\\\\A_{j+1}\\\\\\vdots\\end{pmatrix}$.\n$$A_j\\propto\\beta^j=e^{ijka}$$\nReminder: $a$ is the distance between particles in the $\\hat x$ direction. To get $M^{-1}k$ matrix:\n$$M=\\begin{pmatrix}m&0&0\\\\0&m&0\\\\0&0&\\ddots\\end{pmatrix},\\quad k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/a&2T/a&-T/a&0&\\cdots\\\\\\cdots&0&-T/a&2T/a&-T/a&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\n$$M^{-1}k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/(ma)&2T/(ma)&-T/(ma)&0&\\cdots\\\\\\cdots&0&-T/(ma)&2T/(ma)&-T/(ma)&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\nTo get $\\omega$, since $M^{-1}k$ and $S$ share the same eigenvectors: Calculate $M^{-1}kA=\\omega^2A$. The $j$th term:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\n$$\\omega^2A_j=\\frac{T}{ma}A_j(-e^{-ika}+2+e^{ika})$$\n$$\\omega^2=\\frac{T}{ma}(2-2\\cos ka)=2\\omega_0^2(1-\\cos ka)$$\n$$\\omega^2=4\\omega_0^2\\sin^2\\left(\\frac{ka}{2}\\right)$$\nWhere we have defined $\\omega_0^2\\equiv T/ma$. This is almost the same result that we got from last lecture!\n$\\omega=\\omega(k)$, or $\\omega$ is a function of $k$. This is known as a “dispersion relation.” When $k$ (the wavenumber $k=2\\pi/\\lambda$) is given then $\\omega$ (the angular frequency) is determined.\nOur normal modes are standing waves.\nThis system is infinitely long. All possible $k$ values (wavelengths) are allowed. Each $k$ value corresponds to a different normal mode with angular frequency given by $\\omega(k)$.",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "8.03 Lecture 8"
+      },
+      "review_flags": [
+        "Source intermediate exponential substitution has +e^{ika} rather than -e^{ika}; the source also omits a closing parenthesis, supplied as formatting only. Infinite matrices transcribed as displayed patterns."
+      ]
+    },
+    {
+      "id": "MT_044",
+      "topic": "Discrete Waves",
+      "section": "Finite chain with fixed ends",
+      "content_type": "derivation",
+      "text": "Now we still try to solve a finite system using the solution for the infinite system. Consider the following boundary condition:\n(1) Fixed end:\nBoundary conditions: $y_0=0$, $y_{N+1}=0$.\nWhat are the normal modes that satisfy the boundary conditions? There are two values of $k$ which give the same $\\omega$:\n$$\\omega(k)=\\omega(-k)$$\nTherefore: linear combinations of $e^{ijka}$ and $e^{-ijka}$ are also normal modes. Guess:\n$$y_j=\\operatorname{Re}[e^{i(\\omega t+\\phi)}(\\alpha e^{ijka}+\\beta e^{-ijka})]$$\nWhere $\\alpha$ and $\\beta$ are constants. Use the boundary conditions:\n$$y_0=0\\Rightarrow\\alpha+\\beta=0\\Rightarrow\\alpha=-\\beta$$\n$$y_{N+1}=0\\Rightarrow\\alpha(e^{i(N+1)ka}+e^{-i(N+1)ka})=0$$\n$$2i\\sin(N+1)ka=0\\Rightarrow ka=\\frac{n\\pi}{N+1}$$\nWhere $n$ is a positive integer less than $N$.",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "(1) Fixed end"
+      },
+      "review_flags": [
+        "Source has a plus sign between exponentials after α=-β, inconsistent with sine condition; source says n less than N, check endpoint mode count."
+      ]
+    },
+    {
+      "id": "MT_045",
+      "topic": "Discrete Waves",
+      "section": "Finite chain with open ends",
+      "content_type": "derivation",
+      "text": "(2) Open end:\nBoundary conditions: $y_1=y_0$, $y_{N+1}=y_N$.\nFrom first boundary condition we get:\n$$\\alpha+\\beta=\\alpha e^{ika}+\\beta e^{-ika}$$\n$$\\alpha(1-e^{ika})=\\beta(e^{-ika}-a)$$\nSecond boundary condition:\n$$\\alpha e^{iNka}+\\beta e^{-iNka}=\\alpha e^{i(N+1)ka}+\\beta e^{-i(N+1)ka}$$\n$$\\alpha e^{iNka}(1-e^{ika})=\\beta e^{-iNka}(e^{-ika}-1)$$\nDividing the first condition by the second condition:\n$$e^{iNka}=e^{-iNka}\\Rightarrow e^{2iNka}=1$$\n$$\\Rightarrow ka=\\frac{2n\\pi}{2N}=\\frac{n\\pi}{N}$$\n$$\\beta=\\alpha e^{ika}$$\n$$y_j=\\alpha(e^{ijka}+e^{-i(j-1)ka})$$\n$$=\\alpha e^{-ika/2}(e^{i(j-1/2)ka}+e^{-i(j-1/2)ka})\\propto\\cos(ka(j-1/2))$$",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "(2) Open end"
+      },
+      "review_flags": [
+        "Source prints e^{-ika}-a rather than e^{-ika}-1, and e^{-ika/2} as the prefactor in the final factorisation. Both retained. The division excludes vanishing factors; zero mode not discussed here."
+      ]
+    },
+    {
+      "id": "MT_046",
+      "topic": "Discrete Waves",
+      "section": "Driven finite chain and resonance",
+      "content_type": "worked_example",
+      "text": "(3) Boundary conditions: $y_0=0$, $y_{N+1}=\\Delta\\cos\\omega_dt$.\nNeed to find the “particular solution”.\n$y_j$ must be oscillating at a frequency $\\omega_d$.\nWhat is the corresponding $k_d$ which gives $\\omega_d$? Use $\\omega(k)$:\n$$\\omega_d^2=2\\omega_0^2(1-\\cos k_da)$$\nSolve to get $k_da=\\cos^{-1}\\left(1-\\frac{\\omega_d^2}{2\\omega_0^2}\\right)$.\nGuess:\n$$y_j=\\operatorname{Re}[e^{i\\omega_dt}(\\alpha e^{ijk_da}+\\beta e^{-ijk_da})]$$\nUse the boundary condition at $j=0$:\n$$y_0=0\\Rightarrow\\alpha+\\beta=0\\Rightarrow\\beta=-\\alpha$$\n$$y_j=\\operatorname{Re}[2ie^{i\\omega_dt}A\\sin jk_da]$$\nUse the boundary condition at $j=N+1$:\n$$y_{N+1}=Z\\cos\\omega_dt=\\operatorname{Re}[\\Delta e^{i\\omega_dt}]$$\n$$\\Rightarrow\\Delta=2iA\\sin(N+1)k_da$$\n$$A=\\frac{\\Delta}{2i\\sin(N+1)k_da}$$\n$$\\Rightarrow y_j=\\operatorname{Re}\\left[\\frac{\\Delta\\sin jk_da}{\\sin(N+1)k_da}e^{i\\omega_dt}\\right]=\\frac{\\Delta\\sin jk_da}{\\sin(N+1)k_da}\\cos\\omega_dt$$\nWhich explodes when $k_da=\\frac{n\\pi}{N+1}$!! (When the driving force matches the normal mode frequency)",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "(3)"
+      },
+      "review_flags": [
+        "Source switches α to A and prints Z rather than Δ in one boundary equation; retained."
+      ]
+    },
+    {
+      "id": "MT_047",
+      "topic": "Discrete Waves",
+      "section": "Summary of normal-mode solution method",
+      "content_type": "method",
+      "text": "Summary:\n1. Symmetry + does not explode at the edge of the universe choose $\\Rightarrow\\beta=e^{ika}$.\n2. Equation of motion can be derived from physical laws.\n3. Dispersion relation $\\omega(k)$ can be derived from items 1 and 2.\n4. The allowed $k$ value is determined by boundary conditions. The full solution is a linear combination of normal modes.\n5. Use initial conditions to determine unknowns.",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Summary"
+      },
+      "review_flags": []
+    },
+    {
+      "id": "MT_048",
+      "topic": "Continuous Waves",
+      "section": "Continuum limit, Taylor expansion and wave equation",
+      "content_type": "derivation",
+      "text": "Now make it continuous!!!\n$j$th term of $M^{-1}kA$:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\nIn the continuous limit this equation transforms into:\n$$M^{-1}kA\\Rightarrow\\omega^2 A(x)=\\frac{T}{ma}(-A(x-a)+2A(x)-A(x+a))$$\nIf we Taylor Expand:\n$$A(x-a)=A(x)-aA'(x)+\\frac12a^2A''(x)+\\cdots$$\n$$A(x+a)=A(x)+aA'(x)+\\frac12a^2A''(x)+\\cdots$$\n$$\\Rightarrow-A(x-a)+2A(x)-A(x+a)=-\\frac{\\partial^2A(x)}{\\partial x^2}a^2+\\cdots$$\n$$M^{-1}kA(x)=-\\frac{T}{ma}\\frac{\\partial^2A(x)}{\\partial x^2}a^2+\\cdots$$\nIn the $a\\ll\\text{wavelength}$ we can ignore the $a^3$ and higher order terms. We define $\\rho_L\\equiv m/a$ and $M^{-1}k$ becomes an “operator”:\n$$M^{-1}k\\to-\\frac{T}{\\rho_L}\\frac{\\partial^2}{\\partial x^2}$$\n$$\\frac{\\partial\\psi(x,t)}{\\partial t^2}=\\frac{T}{\\rho_L}\\frac{\\partial\\psi(x,t)}{\\partial x^2}$$\nIn the last equation we plug in the normal mode $e^{ikx}e^{i\\omega t}$.\nDispersion relation:\n$$\\omega^2=\\frac{T}{\\rho_L}k^2$$\n$$\\frac\\omega k=v_p=\\sqrt{\\frac{T}{\\rho_L}}$$\nWhere $v_p$ is the phase velocity, $\\omega$ is the angular frequency and $k$ is the wave number.",
+      "source": {
+        "filename": "L8.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "8.03 Lecture 8"
+      },
+      "review_flags": [
+        "Rendered source omits superscript 2 on both numerator partial derivatives in the wave equation on page 6. Retained as printed; second-order notation appears in L9."
+      ]
+    },
+    {
+      "id": "MT_049",
+      "topic": "Continuous Waves",
+      "section": "Wave equation and long-wavelength dispersion relation",
+      "content_type": "derivation",
+      "text": "Last time:\n$$(1):\\quad-\\ddot x=M^{-1}kx,\\qquad M^{-1}kA=\\omega^2 A$$\n$j$th term of $M^{-1}kA$:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\nIn the continuum limit:\n$$\\omega^2A(x)=\\frac{T}{ma}(-A(x-a)+2A(x)-A(x-a))$$\nIn the Taylor series:\n$$\\approx\\frac{T}{ma}\\left(-\\frac{\\partial^2 A(x)}{\\partial x^2}a^2\\right)$$\n$$(2):=-\\frac{T}{\\rho_L}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\Rightarrow M^{-1}k\\to-\\frac{T}{\\rho_L}\\frac{\\partial^2}{\\partial x^2}\\quad\\text{and }\\psi_j\\to\\psi(x,t)$$\nFrom (1) and (2):\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=\\frac{T}{\\rho_L}\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nOriginal dispersion relation:\n$$\\omega^2=4\\frac{T}{ma}\\sin^2(ka/2)$$\nFrom the fact that $a\\ll2\\pi/k\\Rightarrow ka$ is very small.\n$$\\omega^2\\approx\\frac{4T}{ma}\\left(\\frac{ka}{2}\\right)^2=\\frac{T}{\\rho_L}k^2$$\n$$v_p=\\frac\\omega k=\\sqrt{\\frac{T}{\\rho_L}}$$\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=v_p^2\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nThe last equation is known as the “wave equation.” We get an infinite number of coupled equations of motion.",
+      "source": {
+        "filename": "L9.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "8.03 Lecture 9"
+      },
+      "review_flags": [
+        "Source repeats A(x−a) in the continuum finite difference rather than using A(x+a) for the last term; preserved. ρL is defined in L8, not in the retained text of this page."
+      ]
+    },
+    {
+      "id": "MT_050",
+      "topic": "Continuous Waves",
+      "section": "Separation of variables and normal modes",
+      "content_type": "method",
+      "text": "Come back to the original question: What are the normal modes?\n$$\\psi(x,t)=A(x)B(t)$$\nWe separate $\\psi(x,t)$ into a function that controls the time evolution and a different function that controls the amplitude. Plugging our new $\\psi$ into the wave equation:\n$$A(x)\\frac{\\partial^2 B(t)}{\\partial t^2}=v_p^2B(t)\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\nThis equation must be satisfied for all $x$ and $t$ and so both sides must be equal to a constant. (If this is unfamiliar, think about varying $x$ without varying $t$; the only way the two sides stay equal is if they are constant.) Now we have:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\nSolving the left hand side first:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2$$\n$$\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2v_p^2B(t)$$\n$$\\Rightarrow B(t)=B_m\\sin(\\omega_mt+\\beta_m)$$\nWhere $\\omega_m\\equiv v_pk_m$. Moving to the right hand side:\n$$\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\n$$\\Rightarrow A(t)=C_m\\sin(k_mx+\\alpha_m)$$\nWe now have an expression for the $m$th normal mode:\n$$\\psi_m(x,t)=A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$\\omega_m=v_pk_m$ is decided by the properties of the string. The two unknowns, $\\alpha_m$ and $k_m$, are decided by the boundary conditions. $A_m$, $\\beta_m$ are decided by the initial conditions. (Shown later).\n*Look at the structure of this normal mode solution. Let’s stop and think about what we have learned:\n(1) Each point mass on the string is oscillating harmonically (only up and down; not in the horizontal direction!) at the same frequency and phase!\n(2) Their relative amplitude: sine function! (The same as the discrete system)",
+      "source": {
+        "filename": "L9.pdf",
+        "pages": [
+          2
+        ],
+        "section": "8.03 Lecture 9"
+      },
+      "review_flags": [
+        "Source writes A(t) instead of A(x) in the spatial solution; retained. Same-phase wording may need qualification for opposite signs of spatial amplitude."
+      ]
+    },
+    {
+      "id": "MT_051",
+      "topic": "Continuous Waves",
+      "section": "Fixed-open string boundary conditions and allowed modes",
+      "content_type": "worked_example",
+      "text": "Need to determine the unknown coefficients step by step. Let’s take a concrete example: suppose we have a string, one end is fixed and the other end is open.\nBoundary conditions:\n$$(1)\\quad x=0\\Rightarrow\\psi(0,t)=0$$\n$$(2)\\quad x=L\\Rightarrow\\frac{\\partial\\psi}{\\partial x}(L,t)=0$$\nIf $\\frac{\\partial\\psi(L,t)}{\\partial x}\\ne0$ then there is a net force (the tension does not cancel with the normal force).\nWhat are the normal modes?\n$$(1)\\quad\\Rightarrow\\psi_m(0,t)=A_m\\sin(\\alpha_m)\\sin(\\omega_mt+\\beta_m)=0\\Rightarrow\\alpha_m=0$$\n$$(2)\\quad\\Rightarrow\\frac{\\partial\\psi_m}{\\partial x}=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(k_mx+\\alpha_m)$$\nAt $x=L$:\n$$\\frac{\\partial\\psi_m(L,t)}{\\partial x}=0=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(K_mL)$$\n$$\\Rightarrow k_m L=\\frac\\pi2,\\frac{3\\pi}2,\\frac{5\\pi}2,\\cdots$$\n$$k_m=\\frac{(2m-1)\\pi}{2L}$$\nFor the first mode, $m=1$:\n$$k_1=\\frac\\pi{2L},\\quad\\lambda_1=\\frac{2\\pi}{k_1}=4L,\\quad\\omega_1=vk_1=\\sqrt{\\frac T\\mu}\\frac\\pi{2L}$$\nThe second mode, $m=2$:\n$$k_2=\\frac{3\\pi}{2L},\\quad\\lambda_2=\\frac43L$$\nThe third mode, $m=3$:\n$$k_3=\\frac{5\\pi}{2L},\\quad\\lambda_3=\\frac45L$$\nThe general solution:\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$",
+      "source": {
+        "filename": "L9.pdf",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "section": "8.03 Lecture 9"
+      },
+      "review_flags": [
+        "Source changes k_m to K_m in one cosine, v_p to v and ρL to μ; retained."
+      ]
+    },
+    {
+      "id": "MT_052",
+      "topic": "Continuous Waves",
+      "section": "Initial conditions and orthogonality of sine functions",
+      "content_type": "method",
+      "text": "From the boundary conditions:\n$$\\alpha_m=0,\\qquad k_m=\\frac{(2m-1)\\pi}{2L}$$\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin\\left[\\frac{(2m-1)v\\pi}{2L}t+\\beta_m\\right]\\sin\\left[\\frac{(2m-1)\\pi}{2L}x+\\right]$$\nHow do we extract $A_m$ and $\\beta_m$?\nInitial conditions: (a) $\\dot\\psi(x,0)=0$ and (b) $\\psi(x,0)$ is known.\nFrom (a) we get:\n$$\\dot\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\omega_m\\cos(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$$\\dot\\psi(x,t)=0\\Rightarrow\\beta_m=\\frac\\pi2\\Rightarrow\\psi(x,0)=\\sum_{m=1}^\\infty A_m\\sin\\left(\\frac{(2m-1)\\pi}{2L}x\\right)$$\n(b) How do I extract $A_m$ from the given $\\psi(x,0)$? Use the “orthogonality” of the sine functions:\n$$\\int_0^L\\sin(k_mx)\\sin(k_nx)\\,dx=\\begin{cases}L/2&\\text{if }m=n\\\\0&\\text{if }m\\ne n\\end{cases}\\tag{1}$$\nWe can extract $A_m$ by:\n$$A_m=\\frac2L\\int_0^L\\psi(x,0)\\sin(k_mx)\\,dx$$",
+      "source": {
+        "filename": "L9.pdf",
+        "pages": [
+          5
+        ],
+        "section": "8.03 Lecture 9"
+      },
+      "review_flags": [
+        "Source has a dangling plus sign in the spatial sine argument, and states ψ̇(x,t)=0 rather than ψ̇(x,0)=0 when applying initial conditions. Retained. The final worked integral on page 5 is excluded because the initial displacement profile is specified only by a diagram."
+      ]
+    }
+  ]
+}
