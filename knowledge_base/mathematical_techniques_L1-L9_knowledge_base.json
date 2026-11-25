@@ -392,7 +392,7 @@
       "topic": "Coupled Oscillators",
       "section": "Alternative coordinates and characteristic determinant",
       "content_type": "derivation",
-      "text": "There is an alternative way we can solve for the normal modes. We can define the length of the spring as $l_0$ and define a new origin.\n$$2m\\ddot x_1=k(x_2-x_1-l_0)+k(x_3-x_1-l_0)$$\n$$m\\ddot x_2=k(x_1-x_2+l_0),\\qquad m\\ddot x_3=k(x_1-x_3+l_0)$$\nRedefine the $x_2$ and $x_3$ coordinates:\n$$x'_2=x_2-l_0,\\qquad x'_3=x_3-l_0$$\nNow we have\n$$2m\\ddot x_1=k(x'_2-x_1)+k(x'_3-x_1)$$\n$$m\\ddot x'_2=k(x_1-x'_2),\\quad m\\ddot x'_3=k(x_1-x'_3)$$\nReorganizing:\n$$2m\\ddot x_1=-2kx_1+kx'_2+kx'_3$$\n$$m\\ddot x'_2=kx_1-kx'_2+0x'_3$$\n$$m\\ddot x'_3=kx_1+0x'_2-kx'_3$$\nNow use the definition of normal mode:\n$$\\begin{pmatrix}x_1\\\\x'_2\\\\x'_3\\end{pmatrix}=\\operatorname{Re}\\left[\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}e^{i(\\omega t+\\phi)}\\right]$$\n$$-2m\\omega^2A_1=-2kA_1+kA_2+kA_3$$\n$$-m\\omega^2A_2=kA_1-kA_2+0A_2$$\n$$-m\\omega^2A_3=kA_1+0A_2-kA_3$$\n$$\\Rightarrow0=(-2k+2m\\omega^2)A_1+kA_2+kA_3$$\n$$0=kA_1+(m\\omega^2-k)A_2+0A_3$$\n$$0=KA_1+0A_2+(m\\omega^2-k)A_3$$\nRewrite in matrix notation:\n$$\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}=0$$\nTo get a solution we need to solve the equation where the determinant of the left matrix is zero.\n$$\\det\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}=0$$\n$$(2m\\omega^2-2k)(m\\omega^2-k)^2-2k^2(m\\omega^2-k)=0$$\n$$(m\\omega^2-k)[(2m\\omega^2-2k)(m\\omega^2-k)-2k^2]=0$$\n$$(m\\omega^2-k)\\omega^2(2m^2\\omega^2-4km)=0$$\n$$\\omega=\\sqrt{2k/m},\\sqrt{k/m},0$$\nGet the same result!",
+      "text": "There is an alternative way we can solve for the normal modes. We can define the length of the spring as $l_0$ and define a new origin.\n$$2m\\ddot x_1=k(x_2-x_1-l_0)+k(x_3-x_1-l_0)$$\n$$m\\ddot x_2=k(x_1-x_2+l_0),\\qquad m\\ddot x_3=k(x_1-x_3+l_0)$$\nRedefine the $x_2$ and $x_3$ coordinates:\n$$x'_2=x_2-l_0,\\qquad x'_3=x_3-l_0$$\nNow we have\n$$2m\\ddot x_1=k(x'_2-x_1)+k(x'_3-x_1)$$\n$$m\\ddot x'_2=k(x_1-x'_2),\\quad m\\ddot x'_3=k(x_1-x'_3)$$\nReorganizing:\n$$2m\\ddot x_1=-2kx_1+kx'_2+kx'_3$$\n$$m\\ddot x'_2=kx_1-kx'_2+0x'_3$$\n$$m\\ddot x'_3=kx_1+0x'_2-kx'_3$$\nNow use the definition of normal mode:\n$$\\begin{pmatrix}x_1\\\\x'_2\\\\x'_3\\end{pmatrix}=\\operatorname{Re}\\left[\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}e^{i(\\omega t+\\phi)}\\right]$$\n$$-2m\\omega^2A_1=-2kA_1+kA_2+kA_3$$\n$$-m\\omega^2A_2=kA_1-kA_2+0A_3$$\n$$-m\\omega^2A_3=kA_1+0A_2-kA_3$$\n$$\\Rightarrow0=(-2k+2m\\omega^2)A_1+kA_2+kA_3$$\n$$0=kA_1+(m\\omega^2-k)A_2+0A_3$$\n$$0=kA_1+0A_2+(m\\omega^2-k)A_3$$\nRewrite in matrix notation:\n$$\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}\\begin{pmatrix}A_1\\\\A_2\\\\A_3\\end{pmatrix}=0$$\nTo get a solution we need to solve the equation where the determinant of the left matrix is zero.\n$$\\det\\begin{pmatrix}2m\\omega^2-2k&k&k\\\\k&m\\omega^2-k&0\\\\k&0&m\\omega^2-k\\end{pmatrix}=0$$\n$$(2m\\omega^2-2k)(m\\omega^2-k)^2-2k^2(m\\omega^2-k)=0$$\n$$(m\\omega^2-k)[(2m\\omega^2-2k)(m\\omega^2-k)-2k^2]=0$$\n$$(m\\omega^2-k)\\omega^2(2m^2\\omega^2-4km)=0$$\n$$\\omega=\\sqrt{2k/m},\\sqrt{k/m},0$$\nGet the same result!",
       "source": {
         "filename": "L4.pdf",
         "pages": [
@@ -402,7 +402,7 @@
         "section": "8.03 Lecture 4"
       },
       "review_flags": [
-        "Source has 0A2 instead of 0A3 in one line and uppercase K in a scalar coefficient; retained. New coordinate origin is diagram-dependent; retained coordinate substitutions explicitly stated in text."
+        "Source has 0A2 instead of 0A3 in one line and uppercase K in a scalar coefficient; both corrected from source. New coordinate origin is diagram-dependent; retained coordinate substitutions explicitly stated in text."
       ]
     },
     {
@@ -576,7 +576,7 @@
       "topic": "Symmetry and Normal Modes",
       "section": "Reflection symmetry and commutators",
       "content_type": "derivation",
-      "text": "Symmetry is a very important concept in physics, mathematics and art! In the example we just discussed, we solved the eigenvalue problem $(M^{-1}K)A=\\omega_2A$. We get normal mode frequencies, and amplitude ratios. In fact, we can find the normal modes much easier by symmetry.\nThis system is invariant under reflection! (Physics is unchanged) when we:\n$$x_1\\to-x_2,\\qquad x_2\\to-x_1$$\nThis means that if $x(t)=\\begin{pmatrix}x_1(t)\\\\x_t(t)\\end{pmatrix}$ is a solution then $\\tilde x(t)=\\begin{pmatrix}-x_2(t)\\\\-x_1(t)\\end{pmatrix}$ is also a solution.\nTo describe this mathematically, we define the “symmetry matrix” $S=\\begin{pmatrix}0&-1\\\\-1&0\\end{pmatrix}$ and we have $\\tilde x(t)=Sx(t)$.\nOriginal equation of motion:\n$$\\ddot x(t)=-M^{-1}kx(t)\\quad\\text{where }x(t)=A\\cos(\\omega t+\\phi)\\text{ is a solution} \\tag{1}$$\nIf $\\tilde x(t)=Sx(t)$ is also a solution, then\n$$\\ddot{\\tilde x}(t)=-M^{-1}k\\tilde x(t)$$\n$$\\Rightarrow S\\ddot x(t)=-M^{-1}kSx(t)$$\nWe also know (from multiplying equation 1 by S):\n$$S\\ddot x(t)=-SM^{-1}kx(t)$$\nTherefore we can derive the condition: if $SM^{-1}k=M^{-1}kS\\Rightarrow\\tilde x$ is also a solution.\nTo introduce a new term, we ask “Does $S$ commute with $M^{-1}k$?” Essentially we’re asking if we can pull $S$ through $M^{-1}k$. Mathematically, we denote this\n$$[S,M^{-1}k]=0$$\nWhere the commutator is defined $[A,B]\\equiv AB-BA$. If the commutator is zero, we say the matrices commute.",
+      "text": "Symmetry is a very important concept in physics, mathematics and art! In the example we just discussed, we solved the eigenvalue problem $(M^{-1}k)A=\\omega^2A$. We get normal mode frequencies, and amplitude ratios. In fact, we can find the normal modes much easier by symmetry.\nThis system is invariant under reflection! (Physics is unchanged) when we:\n$$x_1\\to-x_2,\\qquad x_2\\to-x_1$$\nThis means that if $x(t)=\\begin{pmatrix}x_1(t)\\\\x_2(t)\\end{pmatrix}$ is a solution then $\\tilde x(t)=\\begin{pmatrix}-x_2(t)\\\\-x_1(t)\\end{pmatrix}$ is also a solution.\nTo describe this mathematically, we define the “symmetry matrix” $S=\\begin{pmatrix}0&-1\\\\-1&0\\end{pmatrix}$ and we have $\\tilde x(t)=Sx(t)$.\nOriginal equation of motion:\n$$\\ddot x(t)=-M^{-1}kx(t)\\quad\\text{where }x(t)=A\\cos(\\omega t+\\phi)\\text{ is a solution} \\tag{1}$$\nIf $\\tilde x(t)=Sx(t)$ is also a solution, then\n$$\\ddot{\\tilde x}(t)=-M^{-1}k\\tilde x(t)$$\n$$\\Rightarrow S\\ddot x(t)=-M^{-1}kSx(t)$$\nWe also know (from multiplying equation 1 by S):\n$$S\\ddot x(t)=-SM^{-1}kx(t)$$\nTherefore we can derive the condition: if $SM^{-1}k=M^{-1}kS\\Rightarrow\\tilde x$ is also a solution.\nTo introduce a new term, we ask “Does $S$ commute with $M^{-1}k$?” Essentially we’re asking if we can pull $S$ through $M^{-1}k$. Mathematically, we denote this\n$$[S,M^{-1}k]=0$$\nWhere the commutator is defined $[A,B]\\equiv AB-BA$. If the commutator is zero, we say the matrices commute.",
       "source": {
         "filename": "L7.pdf",
         "pages": [
@@ -586,7 +586,7 @@
         "section": "8.03 Lecture 7"
       },
       "review_flags": [
-        "Rendered page 1 prints x_t(t) as the second vector component and appears to print ω₂ instead of ω² in the opening eigenvalue equation; both retained. Source uses lower-case k for stiffness matrix in later equations."
+        "Rendered page 1 prints x_t(t) as the second vector component [changed] and appears to print ω₂ instead of ω² in the opening eigenvalue equation; both changed. Source uses lower-case k for stiffness matrix in later equations - changed to lower case k in initial eigenvalue problem."
       ]
     },
     {
@@ -710,7 +710,7 @@
       "topic": "Discrete Waves",
       "section": "String normal modes and discrete dispersion relation",
       "content_type": "derivation",
-      "text": "Normal modes: $y_j=\\operatorname{Re}[A_je^{i(\\omega t+\\phi)}]$.\nFrom the $S$ matrix, the eigenvectors are $A=\\begin{pmatrix}\\vdots\\\\A_j\\\\A_{j+1}\\\\\\vdots\\end{pmatrix}$.\n$$A_j\\propto\\beta^j=e^{ijka}$$\nReminder: $a$ is the distance between particles in the $\\hat x$ direction. To get $M^{-1}k$ matrix:\n$$M=\\begin{pmatrix}m&0&0\\\\0&m&0\\\\0&0&\\ddots\\end{pmatrix},\\quad k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/a&2T/a&-T/a&0&\\cdots\\\\\\cdots&0&-T/a&2T/a&-T/a&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\n$$M^{-1}k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/(ma)&2T/(ma)&-T/(ma)&0&\\cdots\\\\\\cdots&0&-T/(ma)&2T/(ma)&-T/(ma)&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\nTo get $\\omega$, since $M^{-1}k$ and $S$ share the same eigenvectors: Calculate $M^{-1}kA=\\omega^2A$. The $j$th term:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\n$$\\omega^2A_j=\\frac{T}{ma}A_j(-e^{-ika}+2+e^{ika})$$\n$$\\omega^2=\\frac{T}{ma}(2-2\\cos ka)=2\\omega_0^2(1-\\cos ka)$$\n$$\\omega^2=4\\omega_0^2\\sin^2\\left(\\frac{ka}{2}\\right)$$\nWhere we have defined $\\omega_0^2\\equiv T/ma$. This is almost the same result that we got from last lecture!\n$\\omega=\\omega(k)$, or $\\omega$ is a function of $k$. This is known as a “dispersion relation.” When $k$ (the wavenumber $k=2\\pi/\\lambda$) is given then $\\omega$ (the angular frequency) is determined.\nOur normal modes are standing waves.\nThis system is infinitely long. All possible $k$ values (wavelengths) are allowed. Each $k$ value corresponds to a different normal mode with angular frequency given by $\\omega(k)$.",
+      "text": "Normal modes: $y_j=\\operatorname{Re}[A_je^{i(\\omega t+\\phi)}]$.\nFrom the $S$ matrix, the eigenvectors are $A=\\begin{pmatrix}\\vdots\\\\A_j\\\\A_{j+1}\\\\\\vdots\\end{pmatrix}$.\n$$A_j\\propto\\beta^j=e^{ijka}$$\nReminder: $a$ is the distance between particles in the $\\hat x$ direction. To get $M^{-1}k$ matrix:\n$$M=\\begin{pmatrix}m&0&0\\\\0&m&0\\\\0&0&\\ddots\\end{pmatrix},\\quad k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/a&2T/a&-T/a&0&\\cdots\\\\\\cdots&0&-T/a&2T/a&-T/a&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\n$$M^{-1}k=\\begin{pmatrix}\\cdots&\\cdots&\\cdots&\\cdots&\\cdots&\\cdots\\\\\\cdots&-T/(ma)&2T/(ma)&-T/(ma)&0&\\cdots\\\\\\cdots&0&-T/(ma)&2T/(ma)&-T/(ma)&\\cdots\\\\\\cdots&0&0&\\ddots&\\ddots&\\ddots\\end{pmatrix}$$\nTo get $\\omega$, since $M^{-1}k$ and $S$ share the same eigenvectors: Calculate $M^{-1}kA=\\omega^2A$. The $j$th term:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\n$$\\omega^2A_j=\\frac{T}{ma}A_j(-e^{-ika}+2-e^{ika})$$\n$$\\omega^2=\\frac{T}{ma}(2-2\\cos ka)=2\\omega_0^2(1-\\cos ka)$$\n$$\\omega^2=4\\omega_0^2\\sin^2\\left(\\frac{ka}{2}\\right)$$\nWhere we have defined $\\omega_0^2\\equiv T/ma$. This is almost the same result that we got from last lecture!\n$\\omega=\\omega(k)$, or $\\omega$ is a function of $k$. This is known as a “dispersion relation.” When $k$ (the wavenumber $k=2\\pi/\\lambda$) is given then $\\omega$ (the angular frequency) is determined.\nOur normal modes are standing waves.\nThis system is infinitely long. All possible $k$ values (wavelengths) are allowed. Each $k$ value corresponds to a different normal mode with angular frequency given by $\\omega(k)$.",
       "source": {
         "filename": "L8.pdf",
         "pages": [
@@ -720,7 +720,7 @@
         "section": "8.03 Lecture 8"
       },
       "review_flags": [
-        "Source intermediate exponential substitution has +e^{ika} rather than -e^{ika}; the source also omits a closing parenthesis, supplied as formatting only. Infinite matrices transcribed as displayed patterns."
+        "Source intermediate exponential substitution has +e^{ika} rather than -e^{ika} [changed]; the source also omits a closing parenthesis, supplied as formatting only. Infinite matrices transcribed as displayed patterns."
       ]
     },
     {
@@ -728,7 +728,7 @@
       "topic": "Discrete Waves",
       "section": "Finite chain with fixed ends",
       "content_type": "derivation",
-      "text": "Now we still try to solve a finite system using the solution for the infinite system. Consider the following boundary condition:\n(1) Fixed end:\nBoundary conditions: $y_0=0$, $y_{N+1}=0$.\nWhat are the normal modes that satisfy the boundary conditions? There are two values of $k$ which give the same $\\omega$:\n$$\\omega(k)=\\omega(-k)$$\nTherefore: linear combinations of $e^{ijka}$ and $e^{-ijka}$ are also normal modes. Guess:\n$$y_j=\\operatorname{Re}[e^{i(\\omega t+\\phi)}(\\alpha e^{ijka}+\\beta e^{-ijka})]$$\nWhere $\\alpha$ and $\\beta$ are constants. Use the boundary conditions:\n$$y_0=0\\Rightarrow\\alpha+\\beta=0\\Rightarrow\\alpha=-\\beta$$\n$$y_{N+1}=0\\Rightarrow\\alpha(e^{i(N+1)ka}+e^{-i(N+1)ka})=0$$\n$$2i\\sin(N+1)ka=0\\Rightarrow ka=\\frac{n\\pi}{N+1}$$\nWhere $n$ is a positive integer less than $N$.",
+      "text": "Now we still try to solve a finite system using the solution for the infinite system. Consider the following boundary condition:\n(1) Fixed end:\nBoundary conditions: $y_0=0$, $y_{N+1}=0$.\nWhat are the normal modes that satisfy the boundary conditions? There are two values of $k$ which give the same $\\omega$:\n$$\\omega(k)=\\omega(-k)$$\nTherefore: linear combinations of $e^{ijka}$ and $e^{-ijka}$ are also normal modes. Guess:\n$$y_j=\\operatorname{Re}[e^{i(\\omega t+\\phi)}(\\alpha e^{ijka}+\\beta e^{-ijka})]$$\nWhere $\\alpha$ and $\\beta$ are constants. Use the boundary conditions:\n$$y_0=0\\Rightarrow\\alpha+\\beta=0\\Rightarrow\\alpha=-\\beta$$\n$$y_{N+1}=0\\Rightarrow\\alpha(e^{i(N+1)ka}-e^{-i(N+1)ka})=0$$\n$$2i\\sin(N+1)ka=0\\Rightarrow ka=\\frac{n\\pi}{N+1}$$\nWhere $n$ is a positive integer less than $N$.",
       "source": {
         "filename": "L8.pdf",
         "pages": [
@@ -738,7 +738,7 @@
         "section": "(1) Fixed end"
       },
       "review_flags": [
-        "Source has a plus sign between exponentials after α=-β, inconsistent with sine condition; source says n less than N, check endpoint mode count."
+        "Source has a plus sign between exponentials after α=-β, inconsistent with sine condition [should be - rather than + in y_{N+1} expression, this is changed]; source says n less than N, check endpoint mode count."
       ]
     },
     {
@@ -746,7 +746,7 @@
       "topic": "Discrete Waves",
       "section": "Finite chain with open ends",
       "content_type": "derivation",
-      "text": "(2) Open end:\nBoundary conditions: $y_1=y_0$, $y_{N+1}=y_N$.\nFrom first boundary condition we get:\n$$\\alpha+\\beta=\\alpha e^{ika}+\\beta e^{-ika}$$\n$$\\alpha(1-e^{ika})=\\beta(e^{-ika}-a)$$\nSecond boundary condition:\n$$\\alpha e^{iNka}+\\beta e^{-iNka}=\\alpha e^{i(N+1)ka}+\\beta e^{-i(N+1)ka}$$\n$$\\alpha e^{iNka}(1-e^{ika})=\\beta e^{-iNka}(e^{-ika}-1)$$\nDividing the first condition by the second condition:\n$$e^{iNka}=e^{-iNka}\\Rightarrow e^{2iNka}=1$$\n$$\\Rightarrow ka=\\frac{2n\\pi}{2N}=\\frac{n\\pi}{N}$$\n$$\\beta=\\alpha e^{ika}$$\n$$y_j=\\alpha(e^{ijka}+e^{-i(j-1)ka})$$\n$$=\\alpha e^{-ika/2}(e^{i(j-1/2)ka}+e^{-i(j-1/2)ka})\\propto\\cos(ka(j-1/2))$$",
+      "text": "(2) Open end:\nBoundary conditions: $y_1=y_0$, $y_{N+1}=y_N$.\nFrom first boundary condition we get:\n$$\\alpha+\\beta=\\alpha e^{ika}+\\beta e^{-ika}$$\n$$\\alpha(1-e^{ika})=\\beta(e^{-ika}-1)$$\nSecond boundary condition:\n$$\\alpha e^{iNka}+\\beta e^{-iNka}=\\alpha e^{i(N+1)ka}+\\beta e^{-i(N+1)ka}$$\n$$\\alpha e^{iNka}(1-e^{ika})=\\beta e^{-iNka}(e^{-ika}-1)$$\nDividing the first condition by the second condition:\n$$e^{iNka}=e^{-iNka}\\Rightarrow e^{2iNka}=1$$\n$$\\Rightarrow ka=\\frac{2n\\pi}{2N}=\\frac{n\\pi}{N}$$\n$$\\beta=\\alpha e^{ika}$$\n$$y_j=\\alpha(e^{ijka}+e^{-i(j-1)ka})$$\n$$=\\alpha e^{-ika/2}(e^{i(j-1/2)ka}+e^{-i(j-1/2)ka})\\propto\\cos(ka(j-1/2))$$",
       "source": {
         "filename": "L8.pdf",
         "pages": [
@@ -756,7 +756,7 @@
         "section": "(2) Open end"
       },
       "review_flags": [
-        "Source prints e^{-ika}-a rather than e^{-ika}-1, and e^{-ika/2} as the prefactor in the final factorisation. Both retained. The division excludes vanishing factors; zero mode not discussed here."
+        "Source prints e^{-ika}-a rather than e^{-ika}-1 [this is changed to -1 rather than -a], and e^{-ika/2} as the prefactor in the final factorisation. Both retained. The division excludes vanishing factors; zero mode not discussed here."
       ]
     },
     {
@@ -815,7 +815,7 @@
       "topic": "Continuous Waves",
       "section": "Wave equation and long-wavelength dispersion relation",
       "content_type": "derivation",
-      "text": "Last time:\n$$(1):\\quad-\\ddot x=M^{-1}kx,\\qquad M^{-1}kA=\\omega^2 A$$\n$j$th term of $M^{-1}kA$:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\nIn the continuum limit:\n$$\\omega^2A(x)=\\frac{T}{ma}(-A(x-a)+2A(x)-A(x-a))$$\nIn the Taylor series:\n$$\\approx\\frac{T}{ma}\\left(-\\frac{\\partial^2 A(x)}{\\partial x^2}a^2\\right)$$\n$$(2):=-\\frac{T}{\\rho_L}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\Rightarrow M^{-1}k\\to-\\frac{T}{\\rho_L}\\frac{\\partial^2}{\\partial x^2}\\quad\\text{and }\\psi_j\\to\\psi(x,t)$$\nFrom (1) and (2):\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=\\frac{T}{\\rho_L}\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nOriginal dispersion relation:\n$$\\omega^2=4\\frac{T}{ma}\\sin^2(ka/2)$$\nFrom the fact that $a\\ll2\\pi/k\\Rightarrow ka$ is very small.\n$$\\omega^2\\approx\\frac{4T}{ma}\\left(\\frac{ka}{2}\\right)^2=\\frac{T}{\\rho_L}k^2$$\n$$v_p=\\frac\\omega k=\\sqrt{\\frac{T}{\\rho_L}}$$\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=v_p^2\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nThe last equation is known as the “wave equation.” We get an infinite number of coupled equations of motion.",
+      "text": "Last time:\n$$(1):\\quad-\\ddot x=M^{-1}kx,\\qquad M^{-1}kA=\\omega^2 A$$\n$j$th term of $M^{-1}kA$:\n$$\\omega^2A_j=\\frac{T}{ma}(-A_{j-1}+2A_j-A_{j+1})$$\nIn the continuum limit:\n$$\\omega^2A(x)=\\frac{T}{ma}(-A(x-a)+2A(x)-A(x+a))$$\nIn the Taylor series:\n$$\\approx\\frac{T}{ma}\\left(-\\frac{\\partial^2 A(x)}{\\partial x^2}a^2\\right)$$\n$$(2):=-\\frac{T}{\\rho_L}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\Rightarrow M^{-1}k\\to-\\frac{T}{\\rho_L}\\frac{\\partial^2}{\\partial x^2}\\quad\\text{and }\\psi_j\\to\\psi(x,t)$$\nFrom (1) and (2):\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=\\frac{T}{\\rho_L}\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nOriginal dispersion relation:\n$$\\omega^2=4\\frac{T}{ma}\\sin^2(ka/2)$$\nFrom the fact that $a\\ll2\\pi/k\\Rightarrow ka$ is very small.\n$$\\omega^2\\approx\\frac{4T}{ma}\\left(\\frac{ka}{2}\\right)^2=\\frac{T}{\\rho_L}k^2$$\n$$v_p=\\frac\\omega k=\\sqrt{\\frac{T}{\\rho_L}}$$\n$$\\Rightarrow\\frac{\\partial^2\\psi(x,t)}{\\partial t^2}=v_p^2\\frac{\\partial^2\\psi(x,t)}{\\partial x^2}$$\nThe last equation is known as the “wave equation.” We get an infinite number of coupled equations of motion.",
       "source": {
         "filename": "L9.pdf",
         "pages": [
@@ -825,7 +825,7 @@
         "section": "8.03 Lecture 9"
       },
       "review_flags": [
-        "Source repeats A(x−a) in the continuum finite difference rather than using A(x+a) for the last term; preserved. ρL is defined in L8, not in the retained text of this page."
+        "Source repeats A(x−a) in the continuum finite difference rather than using A(x+a) for the last term; changed. ρL is defined in L8, not in the retained text of this page."
       ]
     },
     {
@@ -833,7 +833,7 @@
       "topic": "Continuous Waves",
       "section": "Separation of variables and normal modes",
       "content_type": "method",
-      "text": "Come back to the original question: What are the normal modes?\n$$\\psi(x,t)=A(x)B(t)$$\nWe separate $\\psi(x,t)$ into a function that controls the time evolution and a different function that controls the amplitude. Plugging our new $\\psi$ into the wave equation:\n$$A(x)\\frac{\\partial^2 B(t)}{\\partial t^2}=v_p^2B(t)\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\nThis equation must be satisfied for all $x$ and $t$ and so both sides must be equal to a constant. (If this is unfamiliar, think about varying $x$ without varying $t$; the only way the two sides stay equal is if they are constant.) Now we have:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\nSolving the left hand side first:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2$$\n$$\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2v_p^2B(t)$$\n$$\\Rightarrow B(t)=B_m\\sin(\\omega_mt+\\beta_m)$$\nWhere $\\omega_m\\equiv v_pk_m$. Moving to the right hand side:\n$$\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\n$$\\Rightarrow A(t)=C_m\\sin(k_mx+\\alpha_m)$$\nWe now have an expression for the $m$th normal mode:\n$$\\psi_m(x,t)=A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$\\omega_m=v_pk_m$ is decided by the properties of the string. The two unknowns, $\\alpha_m$ and $k_m$, are decided by the boundary conditions. $A_m$, $\\beta_m$ are decided by the initial conditions. (Shown later).\n*Look at the structure of this normal mode solution. Let’s stop and think about what we have learned:\n(1) Each point mass on the string is oscillating harmonically (only up and down; not in the horizontal direction!) at the same frequency and phase!\n(2) Their relative amplitude: sine function! (The same as the discrete system)",
+      "text": "Come back to the original question: What are the normal modes?\n$$\\psi(x,t)=A(x)B(t)$$\nWe separate $\\psi(x,t)$ into a function that controls the time evolution and a different function that controls the amplitude. Plugging our new $\\psi$ into the wave equation:\n$$A(x)\\frac{\\partial^2 B(t)}{\\partial t^2}=v_p^2B(t)\\frac{\\partial^2 A(x)}{\\partial x^2}$$\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}$$\nThis equation must be satisfied for all $x$ and $t$ and so both sides must be equal to a constant. (If this is unfamiliar, think about varying $x$ without varying $t$; the only way the two sides stay equal is if they are constant.) Now we have:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\nSolving the left hand side first:\n$$\\frac1{v_p^2 B(t)}\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2$$\n$$\\frac{\\partial^2 B(t)}{\\partial t^2}=-k_m^2v_p^2B(t)$$\n$$\\Rightarrow B(t)=B_m\\sin(\\omega_mt+\\beta_m)$$\nWhere $\\omega_m\\equiv v_pk_m$. Moving to the right hand side:\n$$\\frac1{A(x)}\\frac{\\partial^2 A(x)}{\\partial x^2}=-k_m^2$$\n$$\\Rightarrow A(x)=C_m\\sin(k_mx+\\alpha_m)$$\nWe now have an expression for the $m$th normal mode:\n$$\\psi_m(x,t)=A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$\\omega_m=v_pk_m$ is decided by the properties of the string. The two unknowns, $\\alpha_m$ and $k_m$, are decided by the boundary conditions. $A_m$, $\\beta_m$ are decided by the initial conditions. (Shown later).\n*Look at the structure of this normal mode solution. Let’s stop and think about what we have learned:\n(1) Each point mass on the string is oscillating harmonically (only up and down; not in the horizontal direction!) at the same frequency and phase!\n(2) Their relative amplitude: sine function! (The same as the discrete system)",
       "source": {
         "filename": "L9.pdf",
         "pages": [
@@ -842,7 +842,7 @@
         "section": "8.03 Lecture 9"
       },
       "review_flags": [
-        "Source writes A(t) instead of A(x) in the spatial solution; retained. Same-phase wording may need qualification for opposite signs of spatial amplitude."
+        "Source writes A(t) instead of A(x) in the spatial solution; changed. Same-phase wording may need qualification for opposite signs of spatial amplitude."
       ]
     },
     {
@@ -850,7 +850,7 @@
       "topic": "Continuous Waves",
       "section": "Fixed-open string boundary conditions and allowed modes",
       "content_type": "worked_example",
-      "text": "Need to determine the unknown coefficients step by step. Let’s take a concrete example: suppose we have a string, one end is fixed and the other end is open.\nBoundary conditions:\n$$(1)\\quad x=0\\Rightarrow\\psi(0,t)=0$$\n$$(2)\\quad x=L\\Rightarrow\\frac{\\partial\\psi}{\\partial x}(L,t)=0$$\nIf $\\frac{\\partial\\psi(L,t)}{\\partial x}\\ne0$ then there is a net force (the tension does not cancel with the normal force).\nWhat are the normal modes?\n$$(1)\\quad\\Rightarrow\\psi_m(0,t)=A_m\\sin(\\alpha_m)\\sin(\\omega_mt+\\beta_m)=0\\Rightarrow\\alpha_m=0$$\n$$(2)\\quad\\Rightarrow\\frac{\\partial\\psi_m}{\\partial x}=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(k_mx+\\alpha_m)$$\nAt $x=L$:\n$$\\frac{\\partial\\psi_m(L,t)}{\\partial x}=0=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(K_mL)$$\n$$\\Rightarrow k_m L=\\frac\\pi2,\\frac{3\\pi}2,\\frac{5\\pi}2,\\cdots$$\n$$k_m=\\frac{(2m-1)\\pi}{2L}$$\nFor the first mode, $m=1$:\n$$k_1=\\frac\\pi{2L},\\quad\\lambda_1=\\frac{2\\pi}{k_1}=4L,\\quad\\omega_1=vk_1=\\sqrt{\\frac T\\mu}\\frac\\pi{2L}$$\nThe second mode, $m=2$:\n$$k_2=\\frac{3\\pi}{2L},\\quad\\lambda_2=\\frac43L$$\nThe third mode, $m=3$:\n$$k_3=\\frac{5\\pi}{2L},\\quad\\lambda_3=\\frac45L$$\nThe general solution:\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$",
+      "text": "Need to determine the unknown coefficients step by step. Let’s take a concrete example: suppose we have a string, one end is fixed and the other end is open.\nBoundary conditions:\n$$(1)\\quad x=0\\Rightarrow\\psi(0,t)=0$$\n$$(2)\\quad x=L\\Rightarrow\\frac{\\partial\\psi}{\\partial x}(L,t)=0$$\nIf $\\frac{\\partial\\psi(L,t)}{\\partial x}\\ne0$ then there is a net force (the tension does not cancel with the normal force).\nWhat are the normal modes?\n$$(1)\\quad\\Rightarrow\\psi_m(0,t)=A_m\\sin(\\alpha_m)\\sin(\\omega_mt+\\beta_m)=0\\Rightarrow\\alpha_m=0$$\n$$(2)\\quad\\Rightarrow\\frac{\\partial\\psi_m}{\\partial x}=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(k_mx+\\alpha_m)$$\nAt $x=L$:\n$$\\frac{\\partial\\psi_m(L,t)}{\\partial x}=0=A_mk_m\\sin(\\omega_mt+\\beta_m)\\cos(k_mL)$$\n$$\\Rightarrow k_m L=\\frac\\pi2,\\frac{3\\pi}2,\\frac{5\\pi}2,\\cdots$$\n$$k_m=\\frac{(2m-1)\\pi}{2L}$$\nFor the first mode, $m=1$:\n$$k_1=\\frac\\pi{2L},\\quad\\lambda_1=\\frac{2\\pi}{k_1}=4L,\\quad\\omega_1=v_pk_1=\\sqrt{\\frac T\\mu}\\frac\\pi{2L}$$\nThe second mode, $m=2$:\n$$k_2=\\frac{3\\pi}{2L},\\quad\\lambda_2=\\frac43L$$\nThe third mode, $m=3$:\n$$k_3=\\frac{5\\pi}{2L},\\quad\\lambda_3=\\frac45L$$\nThe general solution:\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$",
       "source": {
         "filename": "L9.pdf",
         "pages": [
@@ -861,7 +861,7 @@
         "section": "8.03 Lecture 9"
       },
       "review_flags": [
-        "Source changes k_m to K_m in one cosine, v_p to v and ρL to μ; retained."
+        "Source changes k_m to K_m in one cosine [changed], v_p to v [changed] and ρL to μ; retained."
       ]
     },
     {
@@ -869,7 +869,7 @@
       "topic": "Continuous Waves",
       "section": "Initial conditions and orthogonality of sine functions",
       "content_type": "method",
-      "text": "From the boundary conditions:\n$$\\alpha_m=0,\\qquad k_m=\\frac{(2m-1)\\pi}{2L}$$\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin\\left[\\frac{(2m-1)v\\pi}{2L}t+\\beta_m\\right]\\sin\\left[\\frac{(2m-1)\\pi}{2L}x+\\right]$$\nHow do we extract $A_m$ and $\\beta_m$?\nInitial conditions: (a) $\\dot\\psi(x,0)=0$ and (b) $\\psi(x,0)$ is known.\nFrom (a) we get:\n$$\\dot\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\omega_m\\cos(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$$\\dot\\psi(x,t)=0\\Rightarrow\\beta_m=\\frac\\pi2\\Rightarrow\\psi(x,0)=\\sum_{m=1}^\\infty A_m\\sin\\left(\\frac{(2m-1)\\pi}{2L}x\\right)$$\n(b) How do I extract $A_m$ from the given $\\psi(x,0)$? Use the “orthogonality” of the sine functions:\n$$\\int_0^L\\sin(k_mx)\\sin(k_nx)\\,dx=\\begin{cases}L/2&\\text{if }m=n\\\\0&\\text{if }m\\ne n\\end{cases}\\tag{1}$$\nWe can extract $A_m$ by:\n$$A_m=\\frac2L\\int_0^L\\psi(x,0)\\sin(k_mx)\\,dx$$",
+      "text": "From the boundary conditions:\n$$\\alpha_m=0,\\qquad k_m=\\frac{(2m-1)\\pi}{2L}$$\n$$\\psi(x,t)=\\sum_{m=1}^\\infty A_m\\sin\\left[\\frac{(2m-1)v\\pi}{2L}t+\\beta_m\\right]\\sin\\left[\\frac{(2m-1)\\pi}{2L}x\\right]$$\nHow do we extract $A_m$ and $\\beta_m$?\nInitial conditions: (a) $\\dot\\psi(x,0)=0$ and (b) $\\psi(x,0)$ is known.\nFrom (a) we get:\n$$\\dot\\psi(x,0)=\\sum_{m=1}^\\infty A_m\\omega_m\\cos(\\omega_mt+\\beta_m)\\sin(k_mx+\\alpha_m)$$\n$$\\dot\\psi(x,t)=0\\Rightarrow\\beta_m=\\frac\\pi2\\Rightarrow\\psi(x,0)=\\sum_{m=1}^\\infty A_m\\sin\\left(\\frac{(2m-1)\\pi}{2L}x\\right)$$\n(b) How do I extract $A_m$ from the given $\\psi(x,0)$? Use the “orthogonality” of the sine functions:\n$$\\int_0^L\\sin(k_mx)\\sin(k_nx)\\,dx=\\begin{cases}L/2&\\text{if }m=n\\\\0&\\text{if }m\\ne n\\end{cases}\\tag{1}$$\nWe can extract $A_m$ by:\n$$A_m=\\frac2L\\int_0^L\\psi(x,0)\\sin(k_mx)\\,dx$$",
       "source": {
         "filename": "L9.pdf",
         "pages": [
@@ -878,7 +878,7 @@
         "section": "8.03 Lecture 9"
       },
       "review_flags": [
-        "Source has a dangling plus sign in the spatial sine argument, and states ψ̇(x,t)=0 rather than ψ̇(x,0)=0 when applying initial conditions. Retained. The final worked integral on page 5 is excluded because the initial displacement profile is specified only by a diagram."
+        "Source has a dangling plus sign in the spatial sine argument [deleted], and states ψ̇(x,t)=0 rather than ψ̇(x,0)=0 when applying initial conditions [amended]. The final worked integral on page 5 is excluded because the initial displacement profile is specified only by a diagram."
       ]
     }
   ]
